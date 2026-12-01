@@ -1,0 +1,9811 @@
+[
+  {
+    "ma_key": "北海道|札幌",
+    "ma_name": "札幌",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "011"
+    ],
+    "minimal_digit_prefixes": [
+      "011"
+    ],
+    "shortest_question_code": "011",
+    "source_row_ids": [
+      "01:7"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|千歳",
+    "ma_name": "千歳",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "0123"
+    ],
+    "minimal_digit_prefixes": [
+      "01232",
+      "01233",
+      "01234",
+      "01236"
+    ],
+    "shortest_question_code": "01232",
+    "source_row_ids": [
+      "01:9"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|夕張",
+    "ma_name": "夕張",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "0123"
+    ],
+    "minimal_digit_prefixes": [
+      "01235",
+      "012390",
+      "012391",
+      "012392",
+      "012393",
+      "012394"
+    ],
+    "shortest_question_code": "01235",
+    "source_row_ids": [
+      "01:10"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|栗山",
+    "ma_name": "栗山",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "0123"
+    ],
+    "minimal_digit_prefixes": [
+      "01237",
+      "012395",
+      "012396",
+      "012397",
+      "012398",
+      "012399"
+    ],
+    "shortest_question_code": "01237",
+    "source_row_ids": [
+      "01:11"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|芦別",
+    "ma_name": "芦別",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "0124"
+    ],
+    "minimal_digit_prefixes": [
+      "0124"
+    ],
+    "shortest_question_code": "0124",
+    "source_row_ids": [
+      "01:12"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|滝川",
+    "ma_name": "滝川",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "0125"
+    ],
+    "minimal_digit_prefixes": [
+      "0125"
+    ],
+    "shortest_question_code": "0125",
+    "source_row_ids": [
+      "01:13"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|岩見沢",
+    "ma_name": "岩見沢",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "0126",
+      "01267"
+    ],
+    "minimal_digit_prefixes": [
+      "0126"
+    ],
+    "shortest_question_code": "0126",
+    "source_row_ids": [
+      "01:14",
+      "01:15"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|当別",
+    "ma_name": "当別",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "0133"
+    ],
+    "minimal_digit_prefixes": [
+      "01332",
+      "01333"
+    ],
+    "shortest_question_code": "01332",
+    "source_row_ids": [
+      "01:17"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|石狩",
+    "ma_name": "石狩",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "0133"
+    ],
+    "minimal_digit_prefixes": [
+      "01336",
+      "01337"
+    ],
+    "shortest_question_code": "01336",
+    "source_row_ids": [
+      "01:18"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|小樽",
+    "ma_name": "小樽",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "0134"
+    ],
+    "minimal_digit_prefixes": [
+      "0134"
+    ],
+    "shortest_question_code": "0134",
+    "source_row_ids": [
+      "01:19"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|余市",
+    "ma_name": "余市",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "0135"
+    ],
+    "minimal_digit_prefixes": [
+      "01352",
+      "01353",
+      "01354"
+    ],
+    "shortest_question_code": "01352",
+    "source_row_ids": [
+      "01:20"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|岩内",
+    "ma_name": "岩内",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "0135"
+    ],
+    "minimal_digit_prefixes": [
+      "01356",
+      "01357"
+    ],
+    "shortest_question_code": "01356",
+    "source_row_ids": [
+      "01:21"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|倶知安",
+    "ma_name": "倶知安",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "0136"
+    ],
+    "minimal_digit_prefixes": [
+      "01362",
+      "01363",
+      "01364",
+      "01365"
+    ],
+    "shortest_question_code": "01362",
+    "source_row_ids": [
+      "01:22"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|寿都",
+    "ma_name": "寿都",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "0136"
+    ],
+    "minimal_digit_prefixes": [
+      "01366",
+      "01367"
+    ],
+    "shortest_question_code": "01366",
+    "source_row_ids": [
+      "01:23"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|鹿部",
+    "ma_name": "鹿部",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "01372"
+    ],
+    "minimal_digit_prefixes": [
+      "01372"
+    ],
+    "shortest_question_code": "01372",
+    "source_row_ids": [
+      "01:24"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|森",
+    "ma_name": "森",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "01374"
+    ],
+    "minimal_digit_prefixes": [
+      "01374"
+    ],
+    "shortest_question_code": "01374",
+    "source_row_ids": [
+      "01:25"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|八雲",
+    "ma_name": "八雲",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "0137",
+      "01377"
+    ],
+    "minimal_digit_prefixes": [
+      "01375",
+      "01376",
+      "01377"
+    ],
+    "shortest_question_code": "01375",
+    "source_row_ids": [
+      "01:26",
+      "01:27"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|今金",
+    "ma_name": "今金",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "0137"
+    ],
+    "minimal_digit_prefixes": [
+      "01378"
+    ],
+    "shortest_question_code": "01378",
+    "source_row_ids": [
+      "01:28"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|函館",
+    "ma_name": "函館",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "0138"
+    ],
+    "minimal_digit_prefixes": [
+      "0138"
+    ],
+    "shortest_question_code": "0138",
+    "source_row_ids": [
+      "01:29"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|木古内",
+    "ma_name": "木古内",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "01392"
+    ],
+    "minimal_digit_prefixes": [
+      "01392"
+    ],
+    "shortest_question_code": "01392",
+    "source_row_ids": [
+      "01:30"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|松前",
+    "ma_name": "松前",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "0139"
+    ],
+    "minimal_digit_prefixes": [
+      "01393",
+      "01394"
+    ],
+    "shortest_question_code": "01393",
+    "source_row_ids": [
+      "01:31"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|江差",
+    "ma_name": "江差",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "0139"
+    ],
+    "minimal_digit_prefixes": [
+      "01395",
+      "01396"
+    ],
+    "shortest_question_code": "01395",
+    "source_row_ids": [
+      "01:32"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|奥尻",
+    "ma_name": "奥尻",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "01397"
+    ],
+    "minimal_digit_prefixes": [
+      "01397"
+    ],
+    "shortest_question_code": "01397",
+    "source_row_ids": [
+      "01:33"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|熊石",
+    "ma_name": "熊石",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "01398"
+    ],
+    "minimal_digit_prefixes": [
+      "01398"
+    ],
+    "shortest_question_code": "01398",
+    "source_row_ids": [
+      "01:34"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|伊達",
+    "ma_name": "伊達",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "0142"
+    ],
+    "minimal_digit_prefixes": [
+      "0142"
+    ],
+    "shortest_question_code": "0142",
+    "source_row_ids": [
+      "01:36"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|室蘭",
+    "ma_name": "室蘭",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "0143"
+    ],
+    "minimal_digit_prefixes": [
+      "0143"
+    ],
+    "shortest_question_code": "0143",
+    "source_row_ids": [
+      "01:37"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|苫小牧",
+    "ma_name": "苫小牧",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "0144"
+    ],
+    "minimal_digit_prefixes": [
+      "0144"
+    ],
+    "shortest_question_code": "0144",
+    "source_row_ids": [
+      "01:38"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|早来",
+    "ma_name": "早来",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "0145"
+    ],
+    "minimal_digit_prefixes": [
+      "01452",
+      "01453"
+    ],
+    "shortest_question_code": "01452",
+    "source_row_ids": [
+      "01:39"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|鵡川",
+    "ma_name": "鵡川",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "0145"
+    ],
+    "minimal_digit_prefixes": [
+      "01454",
+      "01455"
+    ],
+    "shortest_question_code": "01454",
+    "source_row_ids": [
+      "01:40"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|門別富川",
+    "ma_name": "門別富川",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "01456",
+      "01457"
+    ],
+    "minimal_digit_prefixes": [
+      "01456",
+      "01457"
+    ],
+    "shortest_question_code": "01456",
+    "source_row_ids": [
+      "01:41",
+      "01:42"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|浦河",
+    "ma_name": "浦河",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "0146"
+    ],
+    "minimal_digit_prefixes": [
+      "01462",
+      "01463"
+    ],
+    "shortest_question_code": "01462",
+    "source_row_ids": [
+      "01:43"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|静内",
+    "ma_name": "静内",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "0146"
+    ],
+    "minimal_digit_prefixes": [
+      "01464",
+      "01465"
+    ],
+    "shortest_question_code": "01464",
+    "source_row_ids": [
+      "01:44"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|えりも",
+    "ma_name": "えりも",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "01466"
+    ],
+    "minimal_digit_prefixes": [
+      "01466"
+    ],
+    "shortest_question_code": "01466",
+    "source_row_ids": [
+      "01:45"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|斜里",
+    "ma_name": "斜里",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "0152"
+    ],
+    "minimal_digit_prefixes": [
+      "01522",
+      "01523"
+    ],
+    "shortest_question_code": "01522",
+    "source_row_ids": [
+      "01:46"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|網走",
+    "ma_name": "網走",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "0152"
+    ],
+    "minimal_digit_prefixes": [
+      "01524",
+      "01525"
+    ],
+    "shortest_question_code": "01524",
+    "source_row_ids": [
+      "01:47"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|美幌",
+    "ma_name": "美幌",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "0152"
+    ],
+    "minimal_digit_prefixes": [
+      "01527",
+      "01528"
+    ],
+    "shortest_question_code": "01527",
+    "source_row_ids": [
+      "01:48"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|根室",
+    "ma_name": "根室",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "0153"
+    ],
+    "minimal_digit_prefixes": [
+      "01532",
+      "01533"
+    ],
+    "shortest_question_code": "01532",
+    "source_row_ids": [
+      "01:49"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|厚岸",
+    "ma_name": "厚岸",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "0153"
+    ],
+    "minimal_digit_prefixes": [
+      "01535",
+      "01536"
+    ],
+    "shortest_question_code": "01535",
+    "source_row_ids": [
+      "01:50"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|中標津",
+    "ma_name": "中標津",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "0153"
+    ],
+    "minimal_digit_prefixes": [
+      "01534",
+      "01537"
+    ],
+    "shortest_question_code": "01534",
+    "source_row_ids": [
+      "01:51"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|根室標津",
+    "ma_name": "根室標津",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "0153"
+    ],
+    "minimal_digit_prefixes": [
+      "01538",
+      "01539"
+    ],
+    "shortest_question_code": "01538",
+    "source_row_ids": [
+      "01:52"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|釧路",
+    "ma_name": "釧路",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "0154"
+    ],
+    "minimal_digit_prefixes": [
+      "01542",
+      "01543",
+      "01544",
+      "01545",
+      "01546",
+      "01549"
+    ],
+    "shortest_question_code": "01542",
+    "source_row_ids": [
+      "01:53"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|白糠",
+    "ma_name": "白糠",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "01547"
+    ],
+    "minimal_digit_prefixes": [
+      "01547"
+    ],
+    "shortest_question_code": "01547",
+    "source_row_ids": [
+      "01:54"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|弟子屈",
+    "ma_name": "弟子屈",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "015"
+    ],
+    "minimal_digit_prefixes": [
+      "01541",
+      "01548"
+    ],
+    "shortest_question_code": "01541",
+    "source_row_ids": [
+      "01:55"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|帯広",
+    "ma_name": "帯広",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "0155"
+    ],
+    "minimal_digit_prefixes": [
+      "01552",
+      "01553",
+      "01554",
+      "01555",
+      "01556",
+      "01559"
+    ],
+    "shortest_question_code": "01552",
+    "source_row_ids": [
+      "01:56"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|十勝池田",
+    "ma_name": "十勝池田",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "015"
+    ],
+    "minimal_digit_prefixes": [
+      "01551",
+      "01557"
+    ],
+    "shortest_question_code": "01551",
+    "source_row_ids": [
+      "01:57"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|広尾",
+    "ma_name": "広尾",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "01558"
+    ],
+    "minimal_digit_prefixes": [
+      "01558"
+    ],
+    "shortest_question_code": "01558",
+    "source_row_ids": [
+      "01:58"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|本別",
+    "ma_name": "本別",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "0156"
+    ],
+    "minimal_digit_prefixes": [
+      "01562",
+      "01563"
+    ],
+    "shortest_question_code": "01562",
+    "source_row_ids": [
+      "01:59"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|上士幌",
+    "ma_name": "上士幌",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "01564"
+    ],
+    "minimal_digit_prefixes": [
+      "01564"
+    ],
+    "shortest_question_code": "01564",
+    "source_row_ids": [
+      "01:60"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|十勝清水",
+    "ma_name": "十勝清水",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "0156"
+    ],
+    "minimal_digit_prefixes": [
+      "01566",
+      "01567"
+    ],
+    "shortest_question_code": "01566",
+    "source_row_ids": [
+      "01:61"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|北見",
+    "ma_name": "北見",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "0157"
+    ],
+    "minimal_digit_prefixes": [
+      "0157"
+    ],
+    "shortest_question_code": "0157",
+    "source_row_ids": [
+      "01:62"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|紋別",
+    "ma_name": "紋別",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "0158"
+    ],
+    "minimal_digit_prefixes": [
+      "01582",
+      "01583"
+    ],
+    "shortest_question_code": "01582",
+    "source_row_ids": [
+      "01:63"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|遠軽",
+    "ma_name": "遠軽",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "0158"
+    ],
+    "minimal_digit_prefixes": [
+      "01584",
+      "01585"
+    ],
+    "shortest_question_code": "01584",
+    "source_row_ids": [
+      "01:64"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|中湧別",
+    "ma_name": "中湧別",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "01586",
+      "01587"
+    ],
+    "minimal_digit_prefixes": [
+      "01586",
+      "01587"
+    ],
+    "shortest_question_code": "01586",
+    "source_row_ids": [
+      "01:65",
+      "01:66"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|興部",
+    "ma_name": "興部",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "0158"
+    ],
+    "minimal_digit_prefixes": [
+      "01588",
+      "01589"
+    ],
+    "shortest_question_code": "01588",
+    "source_row_ids": [
+      "01:67"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|稚内",
+    "ma_name": "稚内",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "0162"
+    ],
+    "minimal_digit_prefixes": [
+      "0162"
+    ],
+    "shortest_question_code": "0162",
+    "source_row_ids": [
+      "01:69"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|天塩",
+    "ma_name": "天塩",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "01632"
+    ],
+    "minimal_digit_prefixes": [
+      "01632"
+    ],
+    "shortest_question_code": "01632",
+    "source_row_ids": [
+      "01:70"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|浜頓別",
+    "ma_name": "浜頓別",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "01634",
+      "01635"
+    ],
+    "minimal_digit_prefixes": [
+      "01634",
+      "01635"
+    ],
+    "shortest_question_code": "01634",
+    "source_row_ids": [
+      "01:71",
+      "01:72"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|北見枝幸",
+    "ma_name": "北見枝幸",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "0163"
+    ],
+    "minimal_digit_prefixes": [
+      "01636",
+      "01637"
+    ],
+    "shortest_question_code": "01636",
+    "source_row_ids": [
+      "01:73"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|利尻礼文",
+    "ma_name": "利尻礼文",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "0163"
+    ],
+    "minimal_digit_prefixes": [
+      "01638",
+      "01639"
+    ],
+    "shortest_question_code": "01638",
+    "source_row_ids": [
+      "01:74"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|石狩深川",
+    "ma_name": "石狩深川",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "0164"
+    ],
+    "minimal_digit_prefixes": [
+      "01642",
+      "01643"
+    ],
+    "shortest_question_code": "01642",
+    "source_row_ids": [
+      "01:75"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|留萌",
+    "ma_name": "留萌",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "0164"
+    ],
+    "minimal_digit_prefixes": [
+      "01644",
+      "01645"
+    ],
+    "shortest_question_code": "01644",
+    "source_row_ids": [
+      "01:76"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|羽幌",
+    "ma_name": "羽幌",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "0164"
+    ],
+    "minimal_digit_prefixes": [
+      "01646",
+      "01647"
+    ],
+    "shortest_question_code": "01646",
+    "source_row_ids": [
+      "01:77"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|焼尻",
+    "ma_name": "焼尻",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "01648"
+    ],
+    "minimal_digit_prefixes": [
+      "01648"
+    ],
+    "shortest_question_code": "01648",
+    "source_row_ids": [
+      "01:78"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|士別",
+    "ma_name": "士別",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "0165"
+    ],
+    "minimal_digit_prefixes": [
+      "01652",
+      "01653"
+    ],
+    "shortest_question_code": "01652",
+    "source_row_ids": [
+      "01:79"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|名寄",
+    "ma_name": "名寄",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "01654",
+      "01655"
+    ],
+    "minimal_digit_prefixes": [
+      "01654",
+      "01655"
+    ],
+    "shortest_question_code": "01654",
+    "source_row_ids": [
+      "01:80",
+      "01:81"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|美深",
+    "ma_name": "美深",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "01656"
+    ],
+    "minimal_digit_prefixes": [
+      "01656"
+    ],
+    "shortest_question_code": "01656",
+    "source_row_ids": [
+      "01:82"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|上川",
+    "ma_name": "上川",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "01658"
+    ],
+    "minimal_digit_prefixes": [
+      "01658"
+    ],
+    "shortest_question_code": "01658",
+    "source_row_ids": [
+      "01:83"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|旭川",
+    "ma_name": "旭川",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "0166"
+    ],
+    "minimal_digit_prefixes": [
+      "0166"
+    ],
+    "shortest_question_code": "0166",
+    "source_row_ids": [
+      "01:84"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "北海道|富良野",
+    "ma_name": "富良野",
+    "prefecture_group": "北海道",
+    "original_area_codes": [
+      "0167"
+    ],
+    "minimal_digit_prefixes": [
+      "0167"
+    ],
+    "shortest_question_code": "0167",
+    "source_row_ids": [
+      "01:85"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "青森県|弘前",
+    "ma_name": "弘前",
+    "prefecture_group": "青森県",
+    "original_area_codes": [
+      "0172"
+    ],
+    "minimal_digit_prefixes": [
+      "0172"
+    ],
+    "shortest_question_code": "0172",
+    "source_row_ids": [
+      "01:88"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "青森県|五所川原",
+    "ma_name": "五所川原",
+    "prefecture_group": "青森県",
+    "original_area_codes": [
+      "0173"
+    ],
+    "minimal_digit_prefixes": [
+      "01732",
+      "01733",
+      "01734",
+      "01735",
+      "01736"
+    ],
+    "shortest_question_code": "01732",
+    "source_row_ids": [
+      "01:89"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "青森県|鯵ヶ沢",
+    "ma_name": "鯵ヶ沢",
+    "prefecture_group": "青森県",
+    "original_area_codes": [
+      "0173"
+    ],
+    "minimal_digit_prefixes": [
+      "01737",
+      "01738"
+    ],
+    "shortest_question_code": "01737",
+    "source_row_ids": [
+      "01:90"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "青森県|蟹田",
+    "ma_name": "蟹田",
+    "prefecture_group": "青森県",
+    "original_area_codes": [
+      "0174"
+    ],
+    "minimal_digit_prefixes": [
+      "0174"
+    ],
+    "shortest_question_code": "0174",
+    "source_row_ids": [
+      "01:91"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "青森県|むつ",
+    "ma_name": "むつ",
+    "prefecture_group": "青森県",
+    "original_area_codes": [
+      "0175"
+    ],
+    "minimal_digit_prefixes": [
+      "01752",
+      "01753",
+      "01754"
+    ],
+    "shortest_question_code": "01752",
+    "source_row_ids": [
+      "01:92"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "青森県|野辺地",
+    "ma_name": "野辺地",
+    "prefecture_group": "青森県",
+    "original_area_codes": [
+      "0175"
+    ],
+    "minimal_digit_prefixes": [
+      "01756",
+      "01757"
+    ],
+    "shortest_question_code": "01756",
+    "source_row_ids": [
+      "01:93"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "青森県|十和田",
+    "ma_name": "十和田",
+    "prefecture_group": "青森県",
+    "original_area_codes": [
+      "0176"
+    ],
+    "minimal_digit_prefixes": [
+      "0176"
+    ],
+    "shortest_question_code": "0176",
+    "source_row_ids": [
+      "01:94"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "青森県|青森",
+    "ma_name": "青森",
+    "prefecture_group": "青森県",
+    "original_area_codes": [
+      "017"
+    ],
+    "minimal_digit_prefixes": [
+      "0177"
+    ],
+    "shortest_question_code": "0177",
+    "source_row_ids": [
+      "01:95"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "青森県|八戸",
+    "ma_name": "八戸",
+    "prefecture_group": "青森県",
+    "original_area_codes": [
+      "0178"
+    ],
+    "minimal_digit_prefixes": [
+      "0178"
+    ],
+    "shortest_question_code": "0178",
+    "source_row_ids": [
+      "01:96"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "青森県|三戸",
+    "ma_name": "三戸",
+    "prefecture_group": "青森県",
+    "original_area_codes": [
+      "0179"
+    ],
+    "minimal_digit_prefixes": [
+      "0179"
+    ],
+    "shortest_question_code": "0179",
+    "source_row_ids": [
+      "01:97"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "秋田県|横手",
+    "ma_name": "横手",
+    "prefecture_group": "秋田県",
+    "original_area_codes": [
+      "0182"
+    ],
+    "minimal_digit_prefixes": [
+      "0182"
+    ],
+    "shortest_question_code": "0182",
+    "source_row_ids": [
+      "01:100"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "秋田県|湯沢",
+    "ma_name": "湯沢",
+    "prefecture_group": "秋田県",
+    "original_area_codes": [
+      "0183"
+    ],
+    "minimal_digit_prefixes": [
+      "0183"
+    ],
+    "shortest_question_code": "0183",
+    "source_row_ids": [
+      "01:101"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "秋田県|本荘",
+    "ma_name": "本荘",
+    "prefecture_group": "秋田県",
+    "original_area_codes": [
+      "0184"
+    ],
+    "minimal_digit_prefixes": [
+      "0184"
+    ],
+    "shortest_question_code": "0184",
+    "source_row_ids": [
+      "01:102"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "秋田県|男鹿",
+    "ma_name": "男鹿",
+    "prefecture_group": "秋田県",
+    "original_area_codes": [
+      "0185"
+    ],
+    "minimal_digit_prefixes": [
+      "01852",
+      "01853",
+      "01854"
+    ],
+    "shortest_question_code": "01852",
+    "source_row_ids": [
+      "01:103"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "秋田県|能代",
+    "ma_name": "能代",
+    "prefecture_group": "秋田県",
+    "original_area_codes": [
+      "0185"
+    ],
+    "minimal_digit_prefixes": [
+      "01855",
+      "01856",
+      "01857",
+      "01858"
+    ],
+    "shortest_question_code": "01855",
+    "source_row_ids": [
+      "01:104"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "秋田県|鹿角",
+    "ma_name": "鹿角",
+    "prefecture_group": "秋田県",
+    "original_area_codes": [
+      "0186"
+    ],
+    "minimal_digit_prefixes": [
+      "01862",
+      "01863"
+    ],
+    "shortest_question_code": "01862",
+    "source_row_ids": [
+      "01:105"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "秋田県|大館",
+    "ma_name": "大館",
+    "prefecture_group": "秋田県",
+    "original_area_codes": [
+      "0186"
+    ],
+    "minimal_digit_prefixes": [
+      "01864",
+      "01865",
+      "01869"
+    ],
+    "shortest_question_code": "01864",
+    "source_row_ids": [
+      "01:106"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "秋田県|鷹巣",
+    "ma_name": "鷹巣",
+    "prefecture_group": "秋田県",
+    "original_area_codes": [
+      "0186"
+    ],
+    "minimal_digit_prefixes": [
+      "01866",
+      "01867",
+      "01868"
+    ],
+    "shortest_question_code": "01866",
+    "source_row_ids": [
+      "01:107"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "秋田県|角館",
+    "ma_name": "角館",
+    "prefecture_group": "秋田県",
+    "original_area_codes": [
+      "0187"
+    ],
+    "minimal_digit_prefixes": [
+      "01873",
+      "01874",
+      "01875"
+    ],
+    "shortest_question_code": "01873",
+    "source_row_ids": [
+      "01:108"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "秋田県|大曲",
+    "ma_name": "大曲",
+    "prefecture_group": "秋田県",
+    "original_area_codes": [
+      "0187"
+    ],
+    "minimal_digit_prefixes": [
+      "01876",
+      "01877",
+      "01878"
+    ],
+    "shortest_question_code": "01876",
+    "source_row_ids": [
+      "01:109"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "秋田県|秋田",
+    "ma_name": "秋田",
+    "prefecture_group": "秋田県",
+    "original_area_codes": [
+      "018"
+    ],
+    "minimal_digit_prefixes": [
+      "0188"
+    ],
+    "shortest_question_code": "0188",
+    "source_row_ids": [
+      "01:110"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "岩手県|一関",
+    "ma_name": "一関",
+    "prefecture_group": "岩手県",
+    "original_area_codes": [
+      "0191"
+    ],
+    "minimal_digit_prefixes": [
+      "0191"
+    ],
+    "shortest_question_code": "0191",
+    "source_row_ids": [
+      "01:113"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "岩手県|大船渡",
+    "ma_name": "大船渡",
+    "prefecture_group": "岩手県",
+    "original_area_codes": [
+      "0192"
+    ],
+    "minimal_digit_prefixes": [
+      "0192"
+    ],
+    "shortest_question_code": "0192",
+    "source_row_ids": [
+      "01:114"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "岩手県|釜石",
+    "ma_name": "釜石",
+    "prefecture_group": "岩手県",
+    "original_area_codes": [
+      "0193"
+    ],
+    "minimal_digit_prefixes": [
+      "01932",
+      "01933",
+      "01934",
+      "01935"
+    ],
+    "shortest_question_code": "01932",
+    "source_row_ids": [
+      "01:115"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "岩手県|宮古",
+    "ma_name": "宮古",
+    "prefecture_group": "岩手県",
+    "original_area_codes": [
+      "0193"
+    ],
+    "minimal_digit_prefixes": [
+      "01936",
+      "01937",
+      "01938"
+    ],
+    "shortest_question_code": "01936",
+    "source_row_ids": [
+      "01:116"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "岩手県|岩泉",
+    "ma_name": "岩泉",
+    "prefecture_group": "岩手県",
+    "original_area_codes": [
+      "0194"
+    ],
+    "minimal_digit_prefixes": [
+      "01942",
+      "01943",
+      "01944"
+    ],
+    "shortest_question_code": "01942",
+    "source_row_ids": [
+      "01:117"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "岩手県|久慈",
+    "ma_name": "久慈",
+    "prefecture_group": "岩手県",
+    "original_area_codes": [
+      "0194"
+    ],
+    "minimal_digit_prefixes": [
+      "01945",
+      "01946",
+      "01947"
+    ],
+    "shortest_question_code": "01945",
+    "source_row_ids": [
+      "01:118"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "岩手県|二戸",
+    "ma_name": "二戸",
+    "prefecture_group": "岩手県",
+    "original_area_codes": [
+      "0195"
+    ],
+    "minimal_digit_prefixes": [
+      "01952",
+      "01953",
+      "01954",
+      "01955"
+    ],
+    "shortest_question_code": "01952",
+    "source_row_ids": [
+      "01:119"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "岩手県|岩手",
+    "ma_name": "岩手",
+    "prefecture_group": "岩手県",
+    "original_area_codes": [
+      "0195"
+    ],
+    "minimal_digit_prefixes": [
+      "01956",
+      "01957"
+    ],
+    "shortest_question_code": "01956",
+    "source_row_ids": [
+      "01:120"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "岩手県|盛岡",
+    "ma_name": "盛岡",
+    "prefecture_group": "岩手県",
+    "original_area_codes": [
+      "019"
+    ],
+    "minimal_digit_prefixes": [
+      "0196",
+      "0199"
+    ],
+    "shortest_question_code": "0196",
+    "source_row_ids": [
+      "01:121"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "岩手県|水沢",
+    "ma_name": "水沢",
+    "prefecture_group": "岩手県",
+    "original_area_codes": [
+      "0197"
+    ],
+    "minimal_digit_prefixes": [
+      "01972",
+      "01973",
+      "01974",
+      "01975"
+    ],
+    "shortest_question_code": "01972",
+    "source_row_ids": [
+      "01:122"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "岩手県|北上",
+    "ma_name": "北上",
+    "prefecture_group": "岩手県",
+    "original_area_codes": [
+      "0197"
+    ],
+    "minimal_digit_prefixes": [
+      "01976",
+      "01977",
+      "01978"
+    ],
+    "shortest_question_code": "01976",
+    "source_row_ids": [
+      "01:123"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "岩手県|花巻",
+    "ma_name": "花巻",
+    "prefecture_group": "岩手県",
+    "original_area_codes": [
+      "0198"
+    ],
+    "minimal_digit_prefixes": [
+      "01982",
+      "01983",
+      "01984"
+    ],
+    "shortest_question_code": "01982",
+    "source_row_ids": [
+      "01:124"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "岩手県|遠野",
+    "ma_name": "遠野",
+    "prefecture_group": "岩手県",
+    "original_area_codes": [
+      "0198"
+    ],
+    "minimal_digit_prefixes": [
+      "01986",
+      "01987"
+    ],
+    "shortest_question_code": "01986",
+    "source_row_ids": [
+      "01:125"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "宮城県|迫",
+    "ma_name": "迫",
+    "prefecture_group": "宮城県",
+    "original_area_codes": [
+      "0220"
+    ],
+    "minimal_digit_prefixes": [
+      "0220"
+    ],
+    "shortest_question_code": "0220",
+    "source_row_ids": [
+      "02:6"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "宮城県|仙台",
+    "ma_name": "仙台",
+    "prefecture_group": "宮城県",
+    "original_area_codes": [
+      "022"
+    ],
+    "minimal_digit_prefixes": [
+      "0222",
+      "0227",
+      "02230",
+      "02234",
+      "02235",
+      "02236",
+      "02237",
+      "02238",
+      "02239"
+    ],
+    "shortest_question_code": "0222",
+    "source_row_ids": [
+      "02:7"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "宮城県|岩沼",
+    "ma_name": "岩沼",
+    "prefecture_group": "宮城県",
+    "original_area_codes": [
+      "0223"
+    ],
+    "minimal_digit_prefixes": [
+      "02232",
+      "02233"
+    ],
+    "shortest_question_code": "02232",
+    "source_row_ids": [
+      "02:8"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "宮城県|白石",
+    "ma_name": "白石",
+    "prefecture_group": "宮城県",
+    "original_area_codes": [
+      "0224"
+    ],
+    "minimal_digit_prefixes": [
+      "02242",
+      "02243",
+      "02244"
+    ],
+    "shortest_question_code": "02242",
+    "source_row_ids": [
+      "02:9"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "宮城県|大河原",
+    "ma_name": "大河原",
+    "prefecture_group": "宮城県",
+    "original_area_codes": [
+      "0224"
+    ],
+    "minimal_digit_prefixes": [
+      "02245",
+      "02246",
+      "02247",
+      "02248"
+    ],
+    "shortest_question_code": "02245",
+    "source_row_ids": [
+      "02:10"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "宮城県|石巻",
+    "ma_name": "石巻",
+    "prefecture_group": "宮城県",
+    "original_area_codes": [
+      "0225"
+    ],
+    "minimal_digit_prefixes": [
+      "0225"
+    ],
+    "shortest_question_code": "0225",
+    "source_row_ids": [
+      "02:11"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "宮城県|気仙沼",
+    "ma_name": "気仙沼",
+    "prefecture_group": "宮城県",
+    "original_area_codes": [
+      "0226"
+    ],
+    "minimal_digit_prefixes": [
+      "0226"
+    ],
+    "shortest_question_code": "0226",
+    "source_row_ids": [
+      "02:12"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "宮城県|築館",
+    "ma_name": "築館",
+    "prefecture_group": "宮城県",
+    "original_area_codes": [
+      "0228"
+    ],
+    "minimal_digit_prefixes": [
+      "0228"
+    ],
+    "shortest_question_code": "0228",
+    "source_row_ids": [
+      "02:13"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "宮城県|古川",
+    "ma_name": "古川",
+    "prefecture_group": "宮城県",
+    "original_area_codes": [
+      "0229"
+    ],
+    "minimal_digit_prefixes": [
+      "0229"
+    ],
+    "shortest_question_code": "0229",
+    "source_row_ids": [
+      "02:14"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "山形県|新庄",
+    "ma_name": "新庄",
+    "prefecture_group": "山形県",
+    "original_area_codes": [
+      "0233"
+    ],
+    "minimal_digit_prefixes": [
+      "0233"
+    ],
+    "shortest_question_code": "0233",
+    "source_row_ids": [
+      "02:16"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "山形県|酒田",
+    "ma_name": "酒田",
+    "prefecture_group": "山形県",
+    "original_area_codes": [
+      "0234"
+    ],
+    "minimal_digit_prefixes": [
+      "0234"
+    ],
+    "shortest_question_code": "0234",
+    "source_row_ids": [
+      "02:17"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "山形県|鶴岡",
+    "ma_name": "鶴岡",
+    "prefecture_group": "山形県",
+    "original_area_codes": [
+      "0235"
+    ],
+    "minimal_digit_prefixes": [
+      "0235"
+    ],
+    "shortest_question_code": "0235",
+    "source_row_ids": [
+      "02:18"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "山形県|山形",
+    "ma_name": "山形",
+    "prefecture_group": "山形県",
+    "original_area_codes": [
+      "023"
+    ],
+    "minimal_digit_prefixes": [
+      "0236"
+    ],
+    "shortest_question_code": "0236",
+    "source_row_ids": [
+      "02:19"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "山形県|村山",
+    "ma_name": "村山",
+    "prefecture_group": "山形県",
+    "original_area_codes": [
+      "0237"
+    ],
+    "minimal_digit_prefixes": [
+      "02372",
+      "02373",
+      "02374"
+    ],
+    "shortest_question_code": "02372",
+    "source_row_ids": [
+      "02:20"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "山形県|寒河江",
+    "ma_name": "寒河江",
+    "prefecture_group": "山形県",
+    "original_area_codes": [
+      "0237"
+    ],
+    "minimal_digit_prefixes": [
+      "02375",
+      "02376",
+      "02377",
+      "02378"
+    ],
+    "shortest_question_code": "02375",
+    "source_row_ids": [
+      "02:21"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "山形県|米沢",
+    "ma_name": "米沢",
+    "prefecture_group": "山形県",
+    "original_area_codes": [
+      "0238"
+    ],
+    "minimal_digit_prefixes": [
+      "02382",
+      "02383",
+      "02384",
+      "02385",
+      "02389"
+    ],
+    "shortest_question_code": "02382",
+    "source_row_ids": [
+      "02:22"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "山形県|長井",
+    "ma_name": "長井",
+    "prefecture_group": "山形県",
+    "original_area_codes": [
+      "0238"
+    ],
+    "minimal_digit_prefixes": [
+      "02386",
+      "02387",
+      "02388"
+    ],
+    "shortest_question_code": "02386",
+    "source_row_ids": [
+      "02:23"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "福島県|磐城富岡",
+    "ma_name": "磐城富岡",
+    "prefecture_group": "福島県",
+    "original_area_codes": [
+      "0240"
+    ],
+    "minimal_digit_prefixes": [
+      "0240"
+    ],
+    "shortest_question_code": "0240",
+    "source_row_ids": [
+      "02:25"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "福島県|喜多方",
+    "ma_name": "喜多方",
+    "prefecture_group": "福島県",
+    "original_area_codes": [
+      "0241"
+    ],
+    "minimal_digit_prefixes": [
+      "02412",
+      "02413"
+    ],
+    "shortest_question_code": "02412",
+    "source_row_ids": [
+      "02:26"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "福島県|柳津",
+    "ma_name": "柳津",
+    "prefecture_group": "福島県",
+    "original_area_codes": [
+      "0241"
+    ],
+    "minimal_digit_prefixes": [
+      "02414",
+      "02415",
+      "024196",
+      "024197"
+    ],
+    "shortest_question_code": "02414",
+    "source_row_ids": [
+      "02:27"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "福島県|田島",
+    "ma_name": "田島",
+    "prefecture_group": "福島県",
+    "original_area_codes": [
+      "0241"
+    ],
+    "minimal_digit_prefixes": [
+      "02416",
+      "024190",
+      "024191",
+      "024192",
+      "024193",
+      "024194",
+      "024195",
+      "024198",
+      "024199"
+    ],
+    "shortest_question_code": "02416",
+    "source_row_ids": [
+      "02:28"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "福島県|会津山口",
+    "ma_name": "会津山口",
+    "prefecture_group": "福島県",
+    "original_area_codes": [
+      "0241"
+    ],
+    "minimal_digit_prefixes": [
+      "02417",
+      "02418"
+    ],
+    "shortest_question_code": "02417",
+    "source_row_ids": [
+      "02:29"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "福島県|会津若松",
+    "ma_name": "会津若松",
+    "prefecture_group": "福島県",
+    "original_area_codes": [
+      "0242"
+    ],
+    "minimal_digit_prefixes": [
+      "0242"
+    ],
+    "shortest_question_code": "0242",
+    "source_row_ids": [
+      "02:30"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "福島県|二本松",
+    "ma_name": "二本松",
+    "prefecture_group": "福島県",
+    "original_area_codes": [
+      "0243"
+    ],
+    "minimal_digit_prefixes": [
+      "0243"
+    ],
+    "shortest_question_code": "0243",
+    "source_row_ids": [
+      "02:31"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "福島県|原町",
+    "ma_name": "原町",
+    "prefecture_group": "福島県",
+    "original_area_codes": [
+      "0244"
+    ],
+    "minimal_digit_prefixes": [
+      "0244"
+    ],
+    "shortest_question_code": "0244",
+    "source_row_ids": [
+      "02:32"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "福島県|福島",
+    "ma_name": "福島",
+    "prefecture_group": "福島県",
+    "original_area_codes": [
+      "024"
+    ],
+    "minimal_digit_prefixes": [
+      "0245"
+    ],
+    "shortest_question_code": "0245",
+    "source_row_ids": [
+      "02:33"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "福島県|いわき",
+    "ma_name": "いわき",
+    "prefecture_group": "福島県",
+    "original_area_codes": [
+      "0246"
+    ],
+    "minimal_digit_prefixes": [
+      "0246"
+    ],
+    "shortest_question_code": "0246",
+    "source_row_ids": [
+      "02:34"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "福島県|石川",
+    "ma_name": "石川",
+    "prefecture_group": "福島県",
+    "original_area_codes": [
+      "0247"
+    ],
+    "minimal_digit_prefixes": [
+      "02472",
+      "02473",
+      "02474",
+      "02475"
+    ],
+    "shortest_question_code": "02472",
+    "source_row_ids": [
+      "02:35"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "福島県|三春",
+    "ma_name": "三春",
+    "prefecture_group": "福島県",
+    "original_area_codes": [
+      "0247"
+    ],
+    "minimal_digit_prefixes": [
+      "02476",
+      "02477",
+      "02478"
+    ],
+    "shortest_question_code": "02476",
+    "source_row_ids": [
+      "02:36"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "福島県|白河",
+    "ma_name": "白河",
+    "prefecture_group": "福島県",
+    "original_area_codes": [
+      "0248"
+    ],
+    "minimal_digit_prefixes": [
+      "02482",
+      "02483",
+      "02484",
+      "02485"
+    ],
+    "shortest_question_code": "02482",
+    "source_row_ids": [
+      "02:37"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "福島県|須賀川",
+    "ma_name": "須賀川",
+    "prefecture_group": "福島県",
+    "original_area_codes": [
+      "0248"
+    ],
+    "minimal_digit_prefixes": [
+      "02486",
+      "02487",
+      "02488",
+      "02489"
+    ],
+    "shortest_question_code": "02486",
+    "source_row_ids": [
+      "02:38"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "福島県|郡山",
+    "ma_name": "郡山",
+    "prefecture_group": "福島県",
+    "original_area_codes": [
+      "024"
+    ],
+    "minimal_digit_prefixes": [
+      "0249"
+    ],
+    "shortest_question_code": "0249",
+    "source_row_ids": [
+      "02:39"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "新潟県|新津",
+    "ma_name": "新津",
+    "prefecture_group": "新潟県",
+    "original_area_codes": [
+      "0250"
+    ],
+    "minimal_digit_prefixes": [
+      "0250"
+    ],
+    "shortest_question_code": "0250",
+    "source_row_ids": [
+      "02:41"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "新潟県|新潟",
+    "ma_name": "新潟",
+    "prefecture_group": "新潟県",
+    "original_area_codes": [
+      "025"
+    ],
+    "minimal_digit_prefixes": [
+      "0252",
+      "0253"
+    ],
+    "shortest_question_code": "0252",
+    "source_row_ids": [
+      "02:42"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "新潟県|新発田",
+    "ma_name": "新発田",
+    "prefecture_group": "新潟県",
+    "original_area_codes": [
+      "0254"
+    ],
+    "minimal_digit_prefixes": [
+      "02542",
+      "02543",
+      "02544"
+    ],
+    "shortest_question_code": "02542",
+    "source_row_ids": [
+      "02:43"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "新潟県|村上",
+    "ma_name": "村上",
+    "prefecture_group": "新潟県",
+    "original_area_codes": [
+      "0254"
+    ],
+    "minimal_digit_prefixes": [
+      "02545",
+      "02546",
+      "02547",
+      "02548"
+    ],
+    "shortest_question_code": "02545",
+    "source_row_ids": [
+      "02:44"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "新潟県|津川",
+    "ma_name": "津川",
+    "prefecture_group": "新潟県",
+    "original_area_codes": [
+      "0254"
+    ],
+    "minimal_digit_prefixes": [
+      "02549"
+    ],
+    "shortest_question_code": "02549",
+    "source_row_ids": [
+      "02:45"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "新潟県|上越",
+    "ma_name": "上越",
+    "prefecture_group": "新潟県",
+    "original_area_codes": [
+      "025"
+    ],
+    "minimal_digit_prefixes": [
+      "02551",
+      "02552",
+      "02553",
+      "02554"
+    ],
+    "shortest_question_code": "02551",
+    "source_row_ids": [
+      "02:46"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "新潟県|糸魚川",
+    "ma_name": "糸魚川",
+    "prefecture_group": "新潟県",
+    "original_area_codes": [
+      "025"
+    ],
+    "minimal_digit_prefixes": [
+      "02555",
+      "02556",
+      "02560"
+    ],
+    "shortest_question_code": "02555",
+    "source_row_ids": [
+      "02:47"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "新潟県|新井",
+    "ma_name": "新井",
+    "prefecture_group": "新潟県",
+    "original_area_codes": [
+      "0255"
+    ],
+    "minimal_digit_prefixes": [
+      "02557",
+      "02558"
+    ],
+    "shortest_question_code": "02557",
+    "source_row_ids": [
+      "02:48"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "新潟県|安塚",
+    "ma_name": "安塚",
+    "prefecture_group": "新潟県",
+    "original_area_codes": [
+      "025"
+    ],
+    "minimal_digit_prefixes": [
+      "02550",
+      "02559"
+    ],
+    "shortest_question_code": "02550",
+    "source_row_ids": [
+      "02:49"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "新潟県|三条",
+    "ma_name": "三条",
+    "prefecture_group": "新潟県",
+    "original_area_codes": [
+      "0256"
+    ],
+    "minimal_digit_prefixes": [
+      "02562",
+      "02563",
+      "02564",
+      "02565",
+      "02566"
+    ],
+    "shortest_question_code": "02562",
+    "source_row_ids": [
+      "02:50"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "新潟県|巻",
+    "ma_name": "巻",
+    "prefecture_group": "新潟県",
+    "original_area_codes": [
+      "0256"
+    ],
+    "minimal_digit_prefixes": [
+      "02567",
+      "02568",
+      "02569"
+    ],
+    "shortest_question_code": "02567",
+    "source_row_ids": [
+      "02:51"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "新潟県|柏崎",
+    "ma_name": "柏崎",
+    "prefecture_group": "新潟県",
+    "original_area_codes": [
+      "0257"
+    ],
+    "minimal_digit_prefixes": [
+      "02572",
+      "02573",
+      "02574"
+    ],
+    "shortest_question_code": "02572",
+    "source_row_ids": [
+      "02:52"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "新潟県|十日町",
+    "ma_name": "十日町",
+    "prefecture_group": "新潟県",
+    "original_area_codes": [
+      "025"
+    ],
+    "minimal_digit_prefixes": [
+      "02575",
+      "02576",
+      "02580"
+    ],
+    "shortest_question_code": "02575",
+    "source_row_ids": [
+      "02:53"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "新潟県|六日町",
+    "ma_name": "六日町",
+    "prefecture_group": "新潟県",
+    "original_area_codes": [
+      "025"
+    ],
+    "minimal_digit_prefixes": [
+      "02571",
+      "02577",
+      "02578"
+    ],
+    "shortest_question_code": "02571",
+    "source_row_ids": [
+      "02:54"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "新潟県|小出",
+    "ma_name": "小出",
+    "prefecture_group": "新潟県",
+    "original_area_codes": [
+      "025"
+    ],
+    "minimal_digit_prefixes": [
+      "02570",
+      "02579"
+    ],
+    "shortest_question_code": "02570",
+    "source_row_ids": [
+      "02:55"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "新潟県|長岡",
+    "ma_name": "長岡",
+    "prefecture_group": "新潟県",
+    "original_area_codes": [
+      "0258"
+    ],
+    "minimal_digit_prefixes": [
+      "02582",
+      "02583",
+      "02584",
+      "02585",
+      "02586",
+      "02587",
+      "02588",
+      "02589"
+    ],
+    "shortest_question_code": "02582",
+    "source_row_ids": [
+      "02:56"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "新潟県|佐渡",
+    "ma_name": "佐渡",
+    "prefecture_group": "新潟県",
+    "original_area_codes": [
+      "0259"
+    ],
+    "minimal_digit_prefixes": [
+      "0259"
+    ],
+    "shortest_question_code": "0259",
+    "source_row_ids": [
+      "02:57"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "長野県|阿南町",
+    "ma_name": "阿南町",
+    "prefecture_group": "長野県",
+    "original_area_codes": [
+      "0260"
+    ],
+    "minimal_digit_prefixes": [
+      "0260"
+    ],
+    "shortest_question_code": "0260",
+    "source_row_ids": [
+      "02:59"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "長野県|大町",
+    "ma_name": "大町",
+    "prefecture_group": "長野県",
+    "original_area_codes": [
+      "0261"
+    ],
+    "minimal_digit_prefixes": [
+      "0261"
+    ],
+    "shortest_question_code": "0261",
+    "source_row_ids": [
+      "02:60"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "長野県|長野",
+    "ma_name": "長野",
+    "prefecture_group": "長野県",
+    "original_area_codes": [
+      "026"
+    ],
+    "minimal_digit_prefixes": [
+      "0262",
+      "02640",
+      "02646",
+      "02647",
+      "02648",
+      "02649"
+    ],
+    "shortest_question_code": "0262",
+    "source_row_ids": [
+      "02:61"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "長野県|松本",
+    "ma_name": "松本",
+    "prefecture_group": "長野県",
+    "original_area_codes": [
+      "0263"
+    ],
+    "minimal_digit_prefixes": [
+      "0263"
+    ],
+    "shortest_question_code": "0263",
+    "source_row_ids": [
+      "02:62"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "長野県|木曽福島",
+    "ma_name": "木曽福島",
+    "prefecture_group": "長野県",
+    "original_area_codes": [
+      "0264"
+    ],
+    "minimal_digit_prefixes": [
+      "02642",
+      "02643",
+      "02644",
+      "02645"
+    ],
+    "shortest_question_code": "02642",
+    "source_row_ids": [
+      "02:63"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "長野県|飯田",
+    "ma_name": "飯田",
+    "prefecture_group": "長野県",
+    "original_area_codes": [
+      "0265"
+    ],
+    "minimal_digit_prefixes": [
+      "02652",
+      "02653",
+      "02654",
+      "02655"
+    ],
+    "shortest_question_code": "02652",
+    "source_row_ids": [
+      "02:64"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "長野県|伊那",
+    "ma_name": "伊那",
+    "prefecture_group": "長野県",
+    "original_area_codes": [
+      "0265"
+    ],
+    "minimal_digit_prefixes": [
+      "02656",
+      "02657",
+      "02658",
+      "02659"
+    ],
+    "shortest_question_code": "02656",
+    "source_row_ids": [
+      "02:65"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "長野県|諏訪",
+    "ma_name": "諏訪",
+    "prefecture_group": "長野県",
+    "original_area_codes": [
+      "0266"
+    ],
+    "minimal_digit_prefixes": [
+      "0266"
+    ],
+    "shortest_question_code": "0266",
+    "source_row_ids": [
+      "02:66"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "長野県|小諸",
+    "ma_name": "小諸",
+    "prefecture_group": "長野県",
+    "original_area_codes": [
+      "0267"
+    ],
+    "minimal_digit_prefixes": [
+      "02672",
+      "02673",
+      "02674",
+      "02675"
+    ],
+    "shortest_question_code": "02672",
+    "source_row_ids": [
+      "02:67"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "長野県|佐久",
+    "ma_name": "佐久",
+    "prefecture_group": "長野県",
+    "original_area_codes": [
+      "0267"
+    ],
+    "minimal_digit_prefixes": [
+      "02676",
+      "02677",
+      "02678",
+      "02679"
+    ],
+    "shortest_question_code": "02676",
+    "source_row_ids": [
+      "02:68"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "長野県|上田",
+    "ma_name": "上田",
+    "prefecture_group": "長野県",
+    "original_area_codes": [
+      "0268"
+    ],
+    "minimal_digit_prefixes": [
+      "0268"
+    ],
+    "shortest_question_code": "0268",
+    "source_row_ids": [
+      "02:69"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "長野県|中野",
+    "ma_name": "中野",
+    "prefecture_group": "長野県",
+    "original_area_codes": [
+      "0269"
+    ],
+    "minimal_digit_prefixes": [
+      "02692",
+      "02693",
+      "02694",
+      "02695"
+    ],
+    "shortest_question_code": "02692",
+    "source_row_ids": [
+      "02:70"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "長野県|飯山",
+    "ma_name": "飯山",
+    "prefecture_group": "長野県",
+    "original_area_codes": [
+      "0269"
+    ],
+    "minimal_digit_prefixes": [
+      "02696",
+      "02697",
+      "02698"
+    ],
+    "shortest_question_code": "02696",
+    "source_row_ids": [
+      "02:71"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "群馬県|伊勢崎",
+    "ma_name": "伊勢崎",
+    "prefecture_group": "群馬県",
+    "original_area_codes": [
+      "0270"
+    ],
+    "minimal_digit_prefixes": [
+      "0270"
+    ],
+    "shortest_question_code": "0270",
+    "source_row_ids": [
+      "02:73"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "群馬県|前橋",
+    "ma_name": "前橋",
+    "prefecture_group": "群馬県",
+    "original_area_codes": [
+      "027"
+    ],
+    "minimal_digit_prefixes": [
+      "0272",
+      "02780",
+      "02788",
+      "02789"
+    ],
+    "shortest_question_code": "0272",
+    "source_row_ids": [
+      "02:74"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "群馬県|高崎",
+    "ma_name": "高崎",
+    "prefecture_group": "群馬県",
+    "original_area_codes": [
+      "027"
+    ],
+    "minimal_digit_prefixes": [
+      "0273"
+    ],
+    "shortest_question_code": "0273",
+    "source_row_ids": [
+      "02:75"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "群馬県|藤岡",
+    "ma_name": "藤岡",
+    "prefecture_group": "群馬県",
+    "original_area_codes": [
+      "0274"
+    ],
+    "minimal_digit_prefixes": [
+      "02742",
+      "02743",
+      "02744",
+      "02745"
+    ],
+    "shortest_question_code": "02742",
+    "source_row_ids": [
+      "02:76"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "群馬県|富岡",
+    "ma_name": "富岡",
+    "prefecture_group": "群馬県",
+    "original_area_codes": [
+      "0274"
+    ],
+    "minimal_digit_prefixes": [
+      "02746",
+      "02747",
+      "02748"
+    ],
+    "shortest_question_code": "02746",
+    "source_row_ids": [
+      "02:77"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "群馬県|太田",
+    "ma_name": "太田",
+    "prefecture_group": "群馬県",
+    "original_area_codes": [
+      "0276"
+    ],
+    "minimal_digit_prefixes": [
+      "0276"
+    ],
+    "shortest_question_code": "0276",
+    "source_row_ids": [
+      "02:78"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "群馬県|桐生",
+    "ma_name": "桐生",
+    "prefecture_group": "群馬県",
+    "original_area_codes": [
+      "0277"
+    ],
+    "minimal_digit_prefixes": [
+      "0277"
+    ],
+    "shortest_question_code": "0277",
+    "source_row_ids": [
+      "02:79"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "群馬県|沼田",
+    "ma_name": "沼田",
+    "prefecture_group": "群馬県",
+    "original_area_codes": [
+      "0278"
+    ],
+    "minimal_digit_prefixes": [
+      "02782",
+      "02783",
+      "02784",
+      "02785",
+      "02786",
+      "02787"
+    ],
+    "shortest_question_code": "02782",
+    "source_row_ids": [
+      "02:80"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "群馬県|渋川",
+    "ma_name": "渋川",
+    "prefecture_group": "群馬県",
+    "original_area_codes": [
+      "0279"
+    ],
+    "minimal_digit_prefixes": [
+      "02792",
+      "02793",
+      "02794",
+      "02795",
+      "02796",
+      "02797"
+    ],
+    "shortest_question_code": "02792",
+    "source_row_ids": [
+      "02:81"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "群馬県|長野原",
+    "ma_name": "長野原",
+    "prefecture_group": "群馬県",
+    "original_area_codes": [
+      "0279"
+    ],
+    "minimal_digit_prefixes": [
+      "02798",
+      "02799"
+    ],
+    "shortest_question_code": "02798",
+    "source_row_ids": [
+      "02:82"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "栃木県|栃木",
+    "ma_name": "栃木",
+    "prefecture_group": "栃木県",
+    "original_area_codes": [
+      "0282"
+    ],
+    "minimal_digit_prefixes": [
+      "0282"
+    ],
+    "shortest_question_code": "0282",
+    "source_row_ids": [
+      "02:84"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "栃木県|佐野",
+    "ma_name": "佐野",
+    "prefecture_group": "栃木県",
+    "original_area_codes": [
+      "0283"
+    ],
+    "minimal_digit_prefixes": [],
+    "shortest_question_code": null,
+    "source_row_ids": [
+      "02:85"
+    ],
+    "has_unverified_assignments": true
+  },
+  {
+    "ma_key": "栃木県|足利",
+    "ma_name": "足利",
+    "prefecture_group": "栃木県",
+    "original_area_codes": [
+      "0284"
+    ],
+    "minimal_digit_prefixes": [
+      "0284"
+    ],
+    "shortest_question_code": "0284",
+    "source_row_ids": [
+      "02:86"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "栃木県|小山",
+    "ma_name": "小山",
+    "prefecture_group": "栃木県",
+    "original_area_codes": [
+      "0285"
+    ],
+    "minimal_digit_prefixes": [
+      "02852",
+      "02853",
+      "02854",
+      "02855",
+      "02859"
+    ],
+    "shortest_question_code": "02852",
+    "source_row_ids": [
+      "02:87"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "栃木県|真岡",
+    "ma_name": "真岡",
+    "prefecture_group": "栃木県",
+    "original_area_codes": [
+      "0285"
+    ],
+    "minimal_digit_prefixes": [
+      "02856",
+      "02857",
+      "02858"
+    ],
+    "shortest_question_code": "02856",
+    "source_row_ids": [
+      "02:88"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "栃木県|宇都宮",
+    "ma_name": "宇都宮",
+    "prefecture_group": "栃木県",
+    "original_area_codes": [
+      "028"
+    ],
+    "minimal_digit_prefixes": [],
+    "shortest_question_code": null,
+    "source_row_ids": [
+      "02:89"
+    ],
+    "has_unverified_assignments": true
+  },
+  {
+    "ma_key": "栃木県|大田原",
+    "ma_name": "大田原",
+    "prefecture_group": "栃木県",
+    "original_area_codes": [
+      "0287"
+    ],
+    "minimal_digit_prefixes": [],
+    "shortest_question_code": null,
+    "source_row_ids": [
+      "02:90"
+    ],
+    "has_unverified_assignments": true
+  },
+  {
+    "ma_key": "栃木県|黒磯",
+    "ma_name": "黒磯",
+    "prefecture_group": "栃木県",
+    "original_area_codes": [
+      "0287"
+    ],
+    "minimal_digit_prefixes": [
+      "02876",
+      "02877"
+    ],
+    "shortest_question_code": "02876",
+    "source_row_ids": [
+      "02:91"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "栃木県|烏山",
+    "ma_name": "烏山",
+    "prefecture_group": "栃木県",
+    "original_area_codes": [
+      "0287"
+    ],
+    "minimal_digit_prefixes": [],
+    "shortest_question_code": null,
+    "source_row_ids": [
+      "02:92"
+    ],
+    "has_unverified_assignments": true
+  },
+  {
+    "ma_key": "栃木県|今市",
+    "ma_name": "今市",
+    "prefecture_group": "栃木県",
+    "original_area_codes": [
+      "0288"
+    ],
+    "minimal_digit_prefixes": [
+      "0288"
+    ],
+    "shortest_question_code": "0288",
+    "source_row_ids": [
+      "02:93"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "栃木県|鹿沼",
+    "ma_name": "鹿沼",
+    "prefecture_group": "栃木県",
+    "original_area_codes": [
+      "0289"
+    ],
+    "minimal_digit_prefixes": [
+      "02896",
+      "02897",
+      "02898",
+      "02899"
+    ],
+    "shortest_question_code": "02896",
+    "source_row_ids": [
+      "02:94"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "茨城県|古河",
+    "ma_name": "古河",
+    "prefecture_group": "茨城県",
+    "original_area_codes": [
+      "0280"
+    ],
+    "minimal_digit_prefixes": [
+      "0280"
+    ],
+    "shortest_question_code": "0280",
+    "source_row_ids": [
+      "02:96"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "茨城県|鉾田",
+    "ma_name": "鉾田",
+    "prefecture_group": "茨城県",
+    "original_area_codes": [
+      "0291"
+    ],
+    "minimal_digit_prefixes": [
+      "0291"
+    ],
+    "shortest_question_code": "0291",
+    "source_row_ids": [
+      "02:97"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "茨城県|水戸",
+    "ma_name": "水戸",
+    "prefecture_group": "茨城県",
+    "original_area_codes": [
+      "029"
+    ],
+    "minimal_digit_prefixes": [
+      "0292",
+      "02930",
+      "02935",
+      "02936",
+      "02937",
+      "02938",
+      "02939"
+    ],
+    "shortest_question_code": "0292",
+    "source_row_ids": [
+      "02:98"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "茨城県|高萩",
+    "ma_name": "高萩",
+    "prefecture_group": "茨城県",
+    "original_area_codes": [
+      "0293"
+    ],
+    "minimal_digit_prefixes": [
+      "02932",
+      "02933",
+      "02934"
+    ],
+    "shortest_question_code": "02932",
+    "source_row_ids": [
+      "02:99"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "茨城県|常陸太田",
+    "ma_name": "常陸太田",
+    "prefecture_group": "茨城県",
+    "original_area_codes": [
+      "0294"
+    ],
+    "minimal_digit_prefixes": [
+      "0294"
+    ],
+    "shortest_question_code": "0294",
+    "source_row_ids": [
+      "02:100"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "茨城県|常陸大宮",
+    "ma_name": "常陸大宮",
+    "prefecture_group": "茨城県",
+    "original_area_codes": [
+      "0295"
+    ],
+    "minimal_digit_prefixes": [
+      "02955",
+      "02956"
+    ],
+    "shortest_question_code": "02955",
+    "source_row_ids": [
+      "02:101"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "茨城県|大子",
+    "ma_name": "大子",
+    "prefecture_group": "茨城県",
+    "original_area_codes": [
+      "02957"
+    ],
+    "minimal_digit_prefixes": [
+      "02957"
+    ],
+    "shortest_question_code": "02957",
+    "source_row_ids": [
+      "02:102"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "茨城県|下館",
+    "ma_name": "下館",
+    "prefecture_group": "茨城県",
+    "original_area_codes": [
+      "0296"
+    ],
+    "minimal_digit_prefixes": [
+      "02962",
+      "02963",
+      "02964",
+      "02965",
+      "02966"
+    ],
+    "shortest_question_code": "02962",
+    "source_row_ids": [
+      "02:103"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "茨城県|笠間",
+    "ma_name": "笠間",
+    "prefecture_group": "茨城県",
+    "original_area_codes": [
+      "0296"
+    ],
+    "minimal_digit_prefixes": [
+      "02967",
+      "02968"
+    ],
+    "shortest_question_code": "02967",
+    "source_row_ids": [
+      "02:104"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "茨城県|水海道",
+    "ma_name": "水海道",
+    "prefecture_group": "茨城県",
+    "original_area_codes": [
+      "0297"
+    ],
+    "minimal_digit_prefixes": [
+      "02972",
+      "02973",
+      "02974",
+      "02975"
+    ],
+    "shortest_question_code": "02972",
+    "source_row_ids": [
+      "02:105"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "茨城県|竜ヶ崎",
+    "ma_name": "竜ヶ崎",
+    "prefecture_group": "茨城県",
+    "original_area_codes": [
+      "0297"
+    ],
+    "minimal_digit_prefixes": [
+      "02976",
+      "02977",
+      "02978",
+      "02979"
+    ],
+    "shortest_question_code": "02976",
+    "source_row_ids": [
+      "02:106"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "茨城県|土浦",
+    "ma_name": "土浦",
+    "prefecture_group": "茨城県",
+    "original_area_codes": [
+      "029"
+    ],
+    "minimal_digit_prefixes": [
+      "0298"
+    ],
+    "shortest_question_code": "0298",
+    "source_row_ids": [
+      "02:107"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "茨城県|石岡",
+    "ma_name": "石岡",
+    "prefecture_group": "茨城県",
+    "original_area_codes": [
+      "0299"
+    ],
+    "minimal_digit_prefixes": [
+      "02992",
+      "02993",
+      "02994",
+      "02995"
+    ],
+    "shortest_question_code": "02992",
+    "source_row_ids": [
+      "02:108"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "茨城県|潮来",
+    "ma_name": "潮来",
+    "prefecture_group": "茨城県",
+    "original_area_codes": [
+      "0299"
+    ],
+    "minimal_digit_prefixes": [
+      "02996",
+      "02997",
+      "02998",
+      "02999"
+    ],
+    "shortest_question_code": "02996",
+    "source_row_ids": [
+      "02:109"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "東京都|東京",
+    "ma_name": "東京",
+    "prefecture_group": "東京都",
+    "original_area_codes": [
+      "03"
+    ],
+    "minimal_digit_prefixes": [
+      "03"
+    ],
+    "shortest_question_code": "03",
+    "source_row_ids": [
+      "0304:2"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "東京都|武蔵野",
+    "ma_name": "武蔵野",
+    "prefecture_group": "東京都",
+    "original_area_codes": [
+      "042",
+      "0422"
+    ],
+    "minimal_digit_prefixes": [
+      "04222",
+      "04223",
+      "04224",
+      "04225",
+      "04226",
+      "04227",
+      "04228",
+      "04229",
+      "04242",
+      "04243",
+      "04244",
+      "04245",
+      "04246",
+      "04247",
+      "04248",
+      "04249"
+    ],
+    "shortest_question_code": "04222",
+    "source_row_ids": [
+      "0304:3",
+      "0304:5"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "東京都|国分寺",
+    "ma_name": "国分寺",
+    "prefecture_group": "東京都",
+    "original_area_codes": [
+      "042"
+    ],
+    "minimal_digit_prefixes": [
+      "0423",
+      "04220",
+      "04240"
+    ],
+    "shortest_question_code": "0423",
+    "source_row_ids": [
+      "0304:4"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "東京都|立川",
+    "ma_name": "立川",
+    "prefecture_group": "東京都",
+    "original_area_codes": [
+      "042"
+    ],
+    "minimal_digit_prefixes": [
+      "0425",
+      "04280",
+      "04284"
+    ],
+    "shortest_question_code": "0425",
+    "source_row_ids": [
+      "0304:6"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "東京都|八王子",
+    "ma_name": "八王子",
+    "prefecture_group": "東京都",
+    "original_area_codes": [
+      "042"
+    ],
+    "minimal_digit_prefixes": [
+      "0426"
+    ],
+    "shortest_question_code": "0426",
+    "source_row_ids": [
+      "0304:7"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "東京都|青梅",
+    "ma_name": "青梅",
+    "prefecture_group": "東京都",
+    "original_area_codes": [
+      "0428"
+    ],
+    "minimal_digit_prefixes": [
+      "04282",
+      "04283",
+      "04287",
+      "04288",
+      "04289"
+    ],
+    "shortest_question_code": "04282",
+    "source_row_ids": [
+      "0304:8"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "東京都|伊豆大島",
+    "ma_name": "伊豆大島",
+    "prefecture_group": "東京都",
+    "original_area_codes": [
+      "04992"
+    ],
+    "minimal_digit_prefixes": [
+      "04992"
+    ],
+    "shortest_question_code": "04992",
+    "source_row_ids": [
+      "0304:9"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "東京都|三宅",
+    "ma_name": "三宅",
+    "prefecture_group": "東京都",
+    "original_area_codes": [
+      "04994"
+    ],
+    "minimal_digit_prefixes": [
+      "04994"
+    ],
+    "shortest_question_code": "04994",
+    "source_row_ids": [
+      "0304:10"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "東京都|八丈島",
+    "ma_name": "八丈島",
+    "prefecture_group": "東京都",
+    "original_area_codes": [
+      "04996"
+    ],
+    "minimal_digit_prefixes": [
+      "04996"
+    ],
+    "shortest_question_code": "04996",
+    "source_row_ids": [
+      "0304:11"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "東京都|小笠原",
+    "ma_name": "小笠原",
+    "prefecture_group": "東京都",
+    "original_area_codes": [
+      "04998"
+    ],
+    "minimal_digit_prefixes": [
+      "04998"
+    ],
+    "shortest_question_code": "04998",
+    "source_row_ids": [
+      "0304:12"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "千葉県|千葉",
+    "ma_name": "千葉",
+    "prefecture_group": "千葉県",
+    "original_area_codes": [
+      "043"
+    ],
+    "minimal_digit_prefixes": [
+      "0432",
+      "0433",
+      "0434"
+    ],
+    "shortest_question_code": "0432",
+    "source_row_ids": [
+      "0304:13"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "千葉県|市原",
+    "ma_name": "市原",
+    "prefecture_group": "千葉県",
+    "original_area_codes": [
+      "0436"
+    ],
+    "minimal_digit_prefixes": [
+      "0436"
+    ],
+    "shortest_question_code": "0436",
+    "source_row_ids": [
+      "0304:14"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "千葉県|木更津",
+    "ma_name": "木更津",
+    "prefecture_group": "千葉県",
+    "original_area_codes": [
+      "0438",
+      "0439"
+    ],
+    "minimal_digit_prefixes": [
+      "0438",
+      "0439"
+    ],
+    "shortest_question_code": "0438",
+    "source_row_ids": [
+      "0304:15",
+      "0304:16"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "千葉県|館山",
+    "ma_name": "館山",
+    "prefecture_group": "千葉県",
+    "original_area_codes": [
+      "0470"
+    ],
+    "minimal_digit_prefixes": [
+      "04702",
+      "04703",
+      "04704",
+      "04705"
+    ],
+    "shortest_question_code": "04702",
+    "source_row_ids": [
+      "0304:17"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "千葉県|大原",
+    "ma_name": "大原",
+    "prefecture_group": "千葉県",
+    "original_area_codes": [
+      "0470"
+    ],
+    "minimal_digit_prefixes": [
+      "04706",
+      "04707",
+      "04708"
+    ],
+    "shortest_question_code": "04706",
+    "source_row_ids": [
+      "0304:18"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "千葉県|鴨川",
+    "ma_name": "鴨川",
+    "prefecture_group": "千葉県",
+    "original_area_codes": [
+      "04"
+    ],
+    "minimal_digit_prefixes": [
+      "04700",
+      "04709"
+    ],
+    "shortest_question_code": "04700",
+    "source_row_ids": [
+      "0304:19"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "千葉県|柏",
+    "ma_name": "柏",
+    "prefecture_group": "千葉県",
+    "original_area_codes": [
+      "04"
+    ],
+    "minimal_digit_prefixes": [
+      "0471"
+    ],
+    "shortest_question_code": "0471",
+    "source_row_ids": [
+      "0304:20"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "千葉県|市川",
+    "ma_name": "市川",
+    "prefecture_group": "千葉県",
+    "original_area_codes": [
+      "047"
+    ],
+    "minimal_digit_prefixes": [
+      "0473",
+      "04770",
+      "04771",
+      "04772"
+    ],
+    "shortest_question_code": "0473",
+    "source_row_ids": [
+      "0304:21"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "千葉県|船橋",
+    "ma_name": "船橋",
+    "prefecture_group": "千葉県",
+    "original_area_codes": [
+      "047"
+    ],
+    "minimal_digit_prefixes": [
+      "0474",
+      "04775",
+      "04776",
+      "04777"
+    ],
+    "shortest_question_code": "0474",
+    "source_row_ids": [
+      "0304:22"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "千葉県|茂原",
+    "ma_name": "茂原",
+    "prefecture_group": "千葉県",
+    "original_area_codes": [
+      "0475"
+    ],
+    "minimal_digit_prefixes": [
+      "04752",
+      "04753",
+      "04754"
+    ],
+    "shortest_question_code": "04752",
+    "source_row_ids": [
+      "0304:23"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "千葉県|東金",
+    "ma_name": "東金",
+    "prefecture_group": "千葉県",
+    "original_area_codes": [
+      "0475"
+    ],
+    "minimal_digit_prefixes": [
+      "04755",
+      "04756",
+      "04757",
+      "04758"
+    ],
+    "shortest_question_code": "04755",
+    "source_row_ids": [
+      "0304:24"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "千葉県|成田",
+    "ma_name": "成田",
+    "prefecture_group": "千葉県",
+    "original_area_codes": [
+      "0476"
+    ],
+    "minimal_digit_prefixes": [
+      "0476"
+    ],
+    "shortest_question_code": "0476",
+    "source_row_ids": [
+      "0304:25"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "千葉県|佐原",
+    "ma_name": "佐原",
+    "prefecture_group": "千葉県",
+    "original_area_codes": [
+      "0478"
+    ],
+    "minimal_digit_prefixes": [
+      "0478"
+    ],
+    "shortest_question_code": "0478",
+    "source_row_ids": [
+      "0304:26"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "千葉県|銚子",
+    "ma_name": "銚子",
+    "prefecture_group": "千葉県",
+    "original_area_codes": [
+      "0479"
+    ],
+    "minimal_digit_prefixes": [
+      "04792",
+      "04793",
+      "04794",
+      "04795"
+    ],
+    "shortest_question_code": "04792",
+    "source_row_ids": [
+      "0304:27"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "千葉県|八日市場",
+    "ma_name": "八日市場",
+    "prefecture_group": "千葉県",
+    "original_area_codes": [
+      "0479"
+    ],
+    "minimal_digit_prefixes": [
+      "04796",
+      "04797",
+      "04798"
+    ],
+    "shortest_question_code": "04796",
+    "source_row_ids": [
+      "0304:28"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "神奈川県|相模原",
+    "ma_name": "相模原",
+    "prefecture_group": "神奈川県",
+    "original_area_codes": [
+      "042"
+    ],
+    "minimal_digit_prefixes": [
+      "0427",
+      "04281",
+      "04285",
+      "04286"
+    ],
+    "shortest_question_code": "0427",
+    "source_row_ids": [
+      "0304:29"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "神奈川県|川崎",
+    "ma_name": "川崎",
+    "prefecture_group": "神奈川県",
+    "original_area_codes": [
+      "044"
+    ],
+    "minimal_digit_prefixes": [
+      "044"
+    ],
+    "shortest_question_code": "044",
+    "source_row_ids": [
+      "0304:30"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "神奈川県|横浜",
+    "ma_name": "横浜",
+    "prefecture_group": "神奈川県",
+    "original_area_codes": [
+      "045"
+    ],
+    "minimal_digit_prefixes": [
+      "045"
+    ],
+    "shortest_question_code": "045",
+    "source_row_ids": [
+      "0304:31"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "神奈川県|小田原",
+    "ma_name": "小田原",
+    "prefecture_group": "神奈川県",
+    "original_area_codes": [
+      "0460",
+      "0465"
+    ],
+    "minimal_digit_prefixes": [
+      "0460",
+      "0465"
+    ],
+    "shortest_question_code": "0460",
+    "source_row_ids": [
+      "0304:32",
+      "0304:35"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "神奈川県|厚木",
+    "ma_name": "厚木",
+    "prefecture_group": "神奈川県",
+    "original_area_codes": [
+      "046"
+    ],
+    "minimal_digit_prefixes": [
+      "0462",
+      "0464"
+    ],
+    "shortest_question_code": "0462",
+    "source_row_ids": [
+      "0304:33"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "神奈川県|平塚",
+    "ma_name": "平塚",
+    "prefecture_group": "神奈川県",
+    "original_area_codes": [
+      "0463"
+    ],
+    "minimal_digit_prefixes": [
+      "0463"
+    ],
+    "shortest_question_code": "0463",
+    "source_row_ids": [
+      "0304:34"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "神奈川県|藤沢",
+    "ma_name": "藤沢",
+    "prefecture_group": "神奈川県",
+    "original_area_codes": [
+      "0466",
+      "0467"
+    ],
+    "minimal_digit_prefixes": [
+      "0466",
+      "0467"
+    ],
+    "shortest_question_code": "0466",
+    "source_row_ids": [
+      "0304:36",
+      "0304:37"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "神奈川県|横須賀",
+    "ma_name": "横須賀",
+    "prefecture_group": "神奈川県",
+    "original_area_codes": [
+      "046"
+    ],
+    "minimal_digit_prefixes": [
+      "0468"
+    ],
+    "shortest_question_code": "0468",
+    "source_row_ids": [
+      "0304:38"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "埼玉県|所沢",
+    "ma_name": "所沢",
+    "prefecture_group": "埼玉県",
+    "original_area_codes": [
+      "04"
+    ],
+    "minimal_digit_prefixes": [
+      "0420",
+      "04290",
+      "04292",
+      "04293",
+      "04294",
+      "04295",
+      "04296",
+      "04299"
+    ],
+    "shortest_question_code": "0420",
+    "source_row_ids": [
+      "0304:39"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "埼玉県|飯能",
+    "ma_name": "飯能",
+    "prefecture_group": "埼玉県",
+    "original_area_codes": [
+      "042"
+    ],
+    "minimal_digit_prefixes": [
+      "04291",
+      "04297",
+      "04298"
+    ],
+    "shortest_question_code": "04291",
+    "source_row_ids": [
+      "0304:40"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "埼玉県|久喜",
+    "ma_name": "久喜",
+    "prefecture_group": "埼玉県",
+    "original_area_codes": [
+      "0480"
+    ],
+    "minimal_digit_prefixes": [
+      "0480"
+    ],
+    "shortest_question_code": "0480",
+    "source_row_ids": [
+      "0304:41"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "埼玉県|川口",
+    "ma_name": "川口",
+    "prefecture_group": "埼玉県",
+    "original_area_codes": [
+      "048"
+    ],
+    "minimal_digit_prefixes": [
+      "0482",
+      "0483",
+      "0484"
+    ],
+    "shortest_question_code": "0482",
+    "source_row_ids": [
+      "0304:42"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "埼玉県|熊谷",
+    "ma_name": "熊谷",
+    "prefecture_group": "埼玉県",
+    "original_area_codes": [
+      "048"
+    ],
+    "minimal_digit_prefixes": [
+      "0485"
+    ],
+    "shortest_question_code": "0485",
+    "source_row_ids": [
+      "0304:43"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "埼玉県|浦和",
+    "ma_name": "浦和",
+    "prefecture_group": "埼玉県",
+    "original_area_codes": [
+      "048"
+    ],
+    "minimal_digit_prefixes": [
+      "0486",
+      "0487",
+      "0488"
+    ],
+    "shortest_question_code": "0486",
+    "source_row_ids": [
+      "0304:44"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "埼玉県|草加",
+    "ma_name": "草加",
+    "prefecture_group": "埼玉県",
+    "original_area_codes": [
+      "048"
+    ],
+    "minimal_digit_prefixes": [
+      "0489"
+    ],
+    "shortest_question_code": "0489",
+    "source_row_ids": [
+      "0304:45"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "埼玉県|川越",
+    "ma_name": "川越",
+    "prefecture_group": "埼玉県",
+    "original_area_codes": [
+      "049"
+    ],
+    "minimal_digit_prefixes": [
+      "0492"
+    ],
+    "shortest_question_code": "0492",
+    "source_row_ids": [
+      "0304:46"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "埼玉県|東松山",
+    "ma_name": "東松山",
+    "prefecture_group": "埼玉県",
+    "original_area_codes": [
+      "0493"
+    ],
+    "minimal_digit_prefixes": [
+      "0493"
+    ],
+    "shortest_question_code": "0493",
+    "source_row_ids": [
+      "0304:47"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "埼玉県|秩父",
+    "ma_name": "秩父",
+    "prefecture_group": "埼玉県",
+    "original_area_codes": [
+      "0494"
+    ],
+    "minimal_digit_prefixes": [
+      "0494"
+    ],
+    "shortest_question_code": "0494",
+    "source_row_ids": [
+      "0304:48"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "埼玉県|本庄",
+    "ma_name": "本庄",
+    "prefecture_group": "埼玉県",
+    "original_area_codes": [
+      "0495"
+    ],
+    "minimal_digit_prefixes": [
+      "0495"
+    ],
+    "shortest_question_code": "0495",
+    "source_row_ids": [
+      "0304:49"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "愛知県|名古屋",
+    "ma_name": "名古屋",
+    "prefecture_group": "愛知県",
+    "original_area_codes": [
+      "052"
+    ],
+    "minimal_digit_prefixes": [
+      "052"
+    ],
+    "shortest_question_code": "052",
+    "source_row_ids": [
+      "05:6"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "愛知県|田原",
+    "ma_name": "田原",
+    "prefecture_group": "愛知県",
+    "original_area_codes": [
+      "0531"
+    ],
+    "minimal_digit_prefixes": [
+      "0531"
+    ],
+    "shortest_question_code": "0531",
+    "source_row_ids": [
+      "05:7"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "愛知県|豊橋",
+    "ma_name": "豊橋",
+    "prefecture_group": "愛知県",
+    "original_area_codes": [
+      "0532",
+      "0533"
+    ],
+    "minimal_digit_prefixes": [
+      "0532",
+      "0533"
+    ],
+    "shortest_question_code": "0532",
+    "source_row_ids": [
+      "05:8",
+      "05:9"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "愛知県|新城",
+    "ma_name": "新城",
+    "prefecture_group": "愛知県",
+    "original_area_codes": [
+      "0536"
+    ],
+    "minimal_digit_prefixes": [
+      "05362",
+      "05363"
+    ],
+    "shortest_question_code": "05362",
+    "source_row_ids": [
+      "05:10"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "愛知県|設楽",
+    "ma_name": "設楽",
+    "prefecture_group": "愛知県",
+    "original_area_codes": [
+      "0536"
+    ],
+    "minimal_digit_prefixes": [
+      "05366",
+      "05367",
+      "05368"
+    ],
+    "shortest_question_code": "05366",
+    "source_row_ids": [
+      "05:11"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "愛知県|瀬戸",
+    "ma_name": "瀬戸",
+    "prefecture_group": "愛知県",
+    "original_area_codes": [
+      "0561"
+    ],
+    "minimal_digit_prefixes": [
+      "0561"
+    ],
+    "shortest_question_code": "0561",
+    "source_row_ids": [
+      "05:12"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "愛知県|尾張横須賀",
+    "ma_name": "尾張横須賀",
+    "prefecture_group": "愛知県",
+    "original_area_codes": [
+      "0562"
+    ],
+    "minimal_digit_prefixes": [
+      "0562"
+    ],
+    "shortest_question_code": "0562",
+    "source_row_ids": [
+      "05:13"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "愛知県|西尾",
+    "ma_name": "西尾",
+    "prefecture_group": "愛知県",
+    "original_area_codes": [
+      "0563"
+    ],
+    "minimal_digit_prefixes": [
+      "0563"
+    ],
+    "shortest_question_code": "0563",
+    "source_row_ids": [
+      "05:14"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "愛知県|岡崎",
+    "ma_name": "岡崎",
+    "prefecture_group": "愛知県",
+    "original_area_codes": [
+      "0564"
+    ],
+    "minimal_digit_prefixes": [
+      "0564"
+    ],
+    "shortest_question_code": "0564",
+    "source_row_ids": [
+      "05:15"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "愛知県|豊田",
+    "ma_name": "豊田",
+    "prefecture_group": "愛知県",
+    "original_area_codes": [
+      "0565"
+    ],
+    "minimal_digit_prefixes": [
+      "0565"
+    ],
+    "shortest_question_code": "0565",
+    "source_row_ids": [
+      "05:16"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "愛知県|刈谷",
+    "ma_name": "刈谷",
+    "prefecture_group": "愛知県",
+    "original_area_codes": [
+      "0566"
+    ],
+    "minimal_digit_prefixes": [
+      "0566"
+    ],
+    "shortest_question_code": "0566",
+    "source_row_ids": [
+      "05:17"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "愛知県|津島",
+    "ma_name": "津島",
+    "prefecture_group": "愛知県",
+    "original_area_codes": [
+      "0567"
+    ],
+    "minimal_digit_prefixes": [
+      "0567"
+    ],
+    "shortest_question_code": "0567",
+    "source_row_ids": [
+      "05:18"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "愛知県|春日井",
+    "ma_name": "春日井",
+    "prefecture_group": "愛知県",
+    "original_area_codes": [
+      "0568"
+    ],
+    "minimal_digit_prefixes": [
+      "0568"
+    ],
+    "shortest_question_code": "0568",
+    "source_row_ids": [
+      "05:19"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "愛知県|半田",
+    "ma_name": "半田",
+    "prefecture_group": "愛知県",
+    "original_area_codes": [
+      "0569"
+    ],
+    "minimal_digit_prefixes": [
+      "0569"
+    ],
+    "shortest_question_code": "0569",
+    "source_row_ids": [
+      "05:20"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "愛知県|一宮",
+    "ma_name": "一宮",
+    "prefecture_group": "愛知県",
+    "original_area_codes": [
+      "0586",
+      "0587"
+    ],
+    "minimal_digit_prefixes": [
+      "0586",
+      "0587"
+    ],
+    "shortest_question_code": "0586",
+    "source_row_ids": [
+      "05:21",
+      "05:22"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "静岡県|浜松",
+    "ma_name": "浜松",
+    "prefecture_group": "静岡県",
+    "original_area_codes": [
+      "053"
+    ],
+    "minimal_digit_prefixes": [
+      "0534",
+      "0535",
+      "05392",
+      "05398",
+      "053964",
+      "053965",
+      "053966",
+      "053967",
+      "053968",
+      "053969",
+      "053973"
+    ],
+    "shortest_question_code": "0534",
+    "source_row_ids": [
+      "05:24"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "静岡県|掛川",
+    "ma_name": "掛川",
+    "prefecture_group": "静岡県",
+    "original_area_codes": [
+      "0537"
+    ],
+    "minimal_digit_prefixes": [
+      "0537"
+    ],
+    "shortest_question_code": "0537",
+    "source_row_ids": [
+      "05:25"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "静岡県|磐田",
+    "ma_name": "磐田",
+    "prefecture_group": "静岡県",
+    "original_area_codes": [
+      "0538"
+    ],
+    "minimal_digit_prefixes": [
+      "0538"
+    ],
+    "shortest_question_code": "0538",
+    "source_row_ids": [
+      "05:26"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "静岡県|天竜",
+    "ma_name": "天竜",
+    "prefecture_group": "静岡県",
+    "original_area_codes": [
+      "0539"
+    ],
+    "minimal_digit_prefixes": [
+      "053962",
+      "053963",
+      "053974",
+      "053977"
+    ],
+    "shortest_question_code": "053962",
+    "source_row_ids": [
+      "05:27"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "静岡県|静岡",
+    "ma_name": "静岡",
+    "prefecture_group": "静岡県",
+    "original_area_codes": [
+      "054"
+    ],
+    "minimal_digit_prefixes": [
+      "0542",
+      "0543",
+      "0546",
+      "0549"
+    ],
+    "shortest_question_code": "0542",
+    "source_row_ids": [
+      "05:28"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "静岡県|富士宮",
+    "ma_name": "富士宮",
+    "prefecture_group": "静岡県",
+    "original_area_codes": [
+      "0544"
+    ],
+    "minimal_digit_prefixes": [
+      "0544"
+    ],
+    "shortest_question_code": "0544",
+    "source_row_ids": [
+      "05:29"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "静岡県|富士",
+    "ma_name": "富士",
+    "prefecture_group": "静岡県",
+    "original_area_codes": [
+      "0545"
+    ],
+    "minimal_digit_prefixes": [
+      "0545"
+    ],
+    "shortest_question_code": "0545",
+    "source_row_ids": [
+      "05:30"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "静岡県|島田",
+    "ma_name": "島田",
+    "prefecture_group": "静岡県",
+    "original_area_codes": [
+      "0547"
+    ],
+    "minimal_digit_prefixes": [
+      "0547"
+    ],
+    "shortest_question_code": "0547",
+    "source_row_ids": [
+      "05:31"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "静岡県|榛原",
+    "ma_name": "榛原",
+    "prefecture_group": "静岡県",
+    "original_area_codes": [
+      "0548"
+    ],
+    "minimal_digit_prefixes": [
+      "0548"
+    ],
+    "shortest_question_code": "0548",
+    "source_row_ids": [
+      "05:32"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "静岡県|御殿場",
+    "ma_name": "御殿場",
+    "prefecture_group": "静岡県",
+    "original_area_codes": [
+      "0550"
+    ],
+    "minimal_digit_prefixes": [
+      "0550"
+    ],
+    "shortest_question_code": "0550",
+    "source_row_ids": [
+      "05:33"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "静岡県|伊東",
+    "ma_name": "伊東",
+    "prefecture_group": "静岡県",
+    "original_area_codes": [
+      "0557"
+    ],
+    "minimal_digit_prefixes": [
+      "0557"
+    ],
+    "shortest_question_code": "0557",
+    "source_row_ids": [
+      "05:34"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "静岡県|下田",
+    "ma_name": "下田",
+    "prefecture_group": "静岡県",
+    "original_area_codes": [
+      "0558"
+    ],
+    "minimal_digit_prefixes": [
+      "05582",
+      "05583",
+      "05584",
+      "05585",
+      "05586"
+    ],
+    "shortest_question_code": "05582",
+    "source_row_ids": [
+      "05:35"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "静岡県|修善寺",
+    "ma_name": "修善寺",
+    "prefecture_group": "静岡県",
+    "original_area_codes": [
+      "0558"
+    ],
+    "minimal_digit_prefixes": [
+      "05587",
+      "05588",
+      "05589"
+    ],
+    "shortest_question_code": "05587",
+    "source_row_ids": [
+      "05:36"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "静岡県|沼津",
+    "ma_name": "沼津",
+    "prefecture_group": "静岡県",
+    "original_area_codes": [
+      "055"
+    ],
+    "minimal_digit_prefixes": [
+      "0559"
+    ],
+    "shortest_question_code": "0559",
+    "source_row_ids": [
+      "05:37"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "山梨県|韮崎",
+    "ma_name": "韮崎",
+    "prefecture_group": "山梨県",
+    "original_area_codes": [
+      "0551"
+    ],
+    "minimal_digit_prefixes": [
+      "0551"
+    ],
+    "shortest_question_code": "0551",
+    "source_row_ids": [
+      "05:39"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "山梨県|甲府",
+    "ma_name": "甲府",
+    "prefecture_group": "山梨県",
+    "original_area_codes": [
+      "055"
+    ],
+    "minimal_digit_prefixes": [
+      "0552"
+    ],
+    "shortest_question_code": "0552",
+    "source_row_ids": [
+      "05:40"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "山梨県|山梨",
+    "ma_name": "山梨",
+    "prefecture_group": "山梨県",
+    "original_area_codes": [
+      "0553"
+    ],
+    "minimal_digit_prefixes": [
+      "0553"
+    ],
+    "shortest_question_code": "0553",
+    "source_row_ids": [
+      "05:41"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "山梨県|大月",
+    "ma_name": "大月",
+    "prefecture_group": "山梨県",
+    "original_area_codes": [
+      "0554"
+    ],
+    "minimal_digit_prefixes": [
+      "0554"
+    ],
+    "shortest_question_code": "0554",
+    "source_row_ids": [
+      "05:42"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "山梨県|吉田",
+    "ma_name": "吉田",
+    "prefecture_group": "山梨県",
+    "original_area_codes": [
+      "0555"
+    ],
+    "minimal_digit_prefixes": [
+      "0555"
+    ],
+    "shortest_question_code": "0555",
+    "source_row_ids": [
+      "05:43"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "山梨県|鰍沢青柳",
+    "ma_name": "鰍沢青柳",
+    "prefecture_group": "山梨県",
+    "original_area_codes": [
+      "0556"
+    ],
+    "minimal_digit_prefixes": [
+      "05562",
+      "05563",
+      "05564",
+      "05565"
+    ],
+    "shortest_question_code": "05562",
+    "source_row_ids": [
+      "05:44"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "山梨県|身延",
+    "ma_name": "身延",
+    "prefecture_group": "山梨県",
+    "original_area_codes": [
+      "0556"
+    ],
+    "minimal_digit_prefixes": [
+      "05566"
+    ],
+    "shortest_question_code": "05566",
+    "source_row_ids": [
+      "05:45"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "岐阜県|多治見",
+    "ma_name": "多治見",
+    "prefecture_group": "岐阜県",
+    "original_area_codes": [
+      "0572"
+    ],
+    "minimal_digit_prefixes": [
+      "0572"
+    ],
+    "shortest_question_code": "0572",
+    "source_row_ids": [
+      "05:48"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "岐阜県|恵那",
+    "ma_name": "恵那",
+    "prefecture_group": "岐阜県",
+    "original_area_codes": [
+      "0573"
+    ],
+    "minimal_digit_prefixes": [
+      "05732",
+      "05733",
+      "05734",
+      "05735"
+    ],
+    "shortest_question_code": "05732",
+    "source_row_ids": [
+      "05:49"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "岐阜県|中津川",
+    "ma_name": "中津川",
+    "prefecture_group": "岐阜県",
+    "original_area_codes": [
+      "0573"
+    ],
+    "minimal_digit_prefixes": [
+      "05736",
+      "05737",
+      "05738"
+    ],
+    "shortest_question_code": "05736",
+    "source_row_ids": [
+      "05:50"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "岐阜県|美濃加茂",
+    "ma_name": "美濃加茂",
+    "prefecture_group": "岐阜県",
+    "original_area_codes": [
+      "0574"
+    ],
+    "minimal_digit_prefixes": [
+      "05742",
+      "05743",
+      "05744",
+      "05745",
+      "05746"
+    ],
+    "shortest_question_code": "05742",
+    "source_row_ids": [
+      "05:51"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "岐阜県|美濃白川",
+    "ma_name": "美濃白川",
+    "prefecture_group": "岐阜県",
+    "original_area_codes": [
+      "0574"
+    ],
+    "minimal_digit_prefixes": [
+      "05747",
+      "05748"
+    ],
+    "shortest_question_code": "05747",
+    "source_row_ids": [
+      "05:52"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "岐阜県|関",
+    "ma_name": "関",
+    "prefecture_group": "岐阜県",
+    "original_area_codes": [
+      "0575"
+    ],
+    "minimal_digit_prefixes": [
+      "05752",
+      "05753",
+      "05754",
+      "05755"
+    ],
+    "shortest_question_code": "05752",
+    "source_row_ids": [
+      "05:53"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "岐阜県|郡上八幡",
+    "ma_name": "郡上八幡",
+    "prefecture_group": "岐阜県",
+    "original_area_codes": [
+      "0575"
+    ],
+    "minimal_digit_prefixes": [
+      "05756",
+      "05757",
+      "05758"
+    ],
+    "shortest_question_code": "05756",
+    "source_row_ids": [
+      "05:54"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "岐阜県|下呂",
+    "ma_name": "下呂",
+    "prefecture_group": "岐阜県",
+    "original_area_codes": [
+      "0576"
+    ],
+    "minimal_digit_prefixes": [
+      "05762",
+      "05763",
+      "05764",
+      "05765",
+      "05766",
+      "05767",
+      "05768"
+    ],
+    "shortest_question_code": "05762",
+    "source_row_ids": [
+      "05:55"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "岐阜県|荘川",
+    "ma_name": "荘川",
+    "prefecture_group": "岐阜県",
+    "original_area_codes": [
+      "05769"
+    ],
+    "minimal_digit_prefixes": [
+      "05769"
+    ],
+    "shortest_question_code": "05769",
+    "source_row_ids": [
+      "05:56"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "岐阜県|高山",
+    "ma_name": "高山",
+    "prefecture_group": "岐阜県",
+    "original_area_codes": [
+      "0577"
+    ],
+    "minimal_digit_prefixes": [
+      "0577"
+    ],
+    "shortest_question_code": "0577",
+    "source_row_ids": [
+      "05:57"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "岐阜県|神岡",
+    "ma_name": "神岡",
+    "prefecture_group": "岐阜県",
+    "original_area_codes": [
+      "0578"
+    ],
+    "minimal_digit_prefixes": [
+      "0578"
+    ],
+    "shortest_question_code": "0578",
+    "source_row_ids": [
+      "05:58"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "岐阜県|高畠",
+    "ma_name": "高畠",
+    "prefecture_group": "岐阜県",
+    "original_area_codes": [
+      "0581"
+    ],
+    "minimal_digit_prefixes": [
+      "0581"
+    ],
+    "shortest_question_code": "0581",
+    "source_row_ids": [
+      "05:59"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "岐阜県|岐阜",
+    "ma_name": "岐阜",
+    "prefecture_group": "岐阜県",
+    "original_area_codes": [
+      "058"
+    ],
+    "minimal_digit_prefixes": [
+      "0582",
+      "0583"
+    ],
+    "shortest_question_code": "0582",
+    "source_row_ids": [
+      "05:60"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "岐阜県|大垣",
+    "ma_name": "大垣",
+    "prefecture_group": "岐阜県",
+    "original_area_codes": [
+      "0584"
+    ],
+    "minimal_digit_prefixes": [
+      "0584"
+    ],
+    "shortest_question_code": "0584",
+    "source_row_ids": [
+      "05:61"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "岐阜県|揖斐川",
+    "ma_name": "揖斐川",
+    "prefecture_group": "岐阜県",
+    "original_area_codes": [
+      "0585"
+    ],
+    "minimal_digit_prefixes": [
+      "0585"
+    ],
+    "shortest_question_code": "0585",
+    "source_row_ids": [
+      "05:62"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "三重県|津",
+    "ma_name": "津",
+    "prefecture_group": "三重県",
+    "original_area_codes": [
+      "059"
+    ],
+    "minimal_digit_prefixes": [
+      "0592",
+      "05999"
+    ],
+    "shortest_question_code": "0592",
+    "source_row_ids": [
+      "05:64"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "三重県|四日市",
+    "ma_name": "四日市",
+    "prefecture_group": "三重県",
+    "original_area_codes": [
+      "059"
+    ],
+    "minimal_digit_prefixes": [
+      "0593"
+    ],
+    "shortest_question_code": "0593",
+    "source_row_ids": [
+      "05:65"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "三重県|桑名",
+    "ma_name": "桑名",
+    "prefecture_group": "三重県",
+    "original_area_codes": [
+      "0594"
+    ],
+    "minimal_digit_prefixes": [
+      "0594"
+    ],
+    "shortest_question_code": "0594",
+    "source_row_ids": [
+      "05:66"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "三重県|上野",
+    "ma_name": "上野",
+    "prefecture_group": "三重県",
+    "original_area_codes": [
+      "0595"
+    ],
+    "minimal_digit_prefixes": [
+      "05952",
+      "05953",
+      "05954",
+      "05955",
+      "05956",
+      "05957"
+    ],
+    "shortest_question_code": "05952",
+    "source_row_ids": [
+      "05:67"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "三重県|亀山",
+    "ma_name": "亀山",
+    "prefecture_group": "三重県",
+    "original_area_codes": [
+      "0595"
+    ],
+    "minimal_digit_prefixes": [
+      "05958",
+      "05959"
+    ],
+    "shortest_question_code": "05958",
+    "source_row_ids": [
+      "05:68"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "三重県|伊勢",
+    "ma_name": "伊勢",
+    "prefecture_group": "三重県",
+    "original_area_codes": [
+      "0596"
+    ],
+    "minimal_digit_prefixes": [
+      "0596"
+    ],
+    "shortest_question_code": "0596",
+    "source_row_ids": [
+      "05:69"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "三重県|尾鷲",
+    "ma_name": "尾鷲",
+    "prefecture_group": "三重県",
+    "original_area_codes": [
+      "0597"
+    ],
+    "minimal_digit_prefixes": [
+      "05972",
+      "05973"
+    ],
+    "shortest_question_code": "05972",
+    "source_row_ids": [
+      "05:70"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "三重県|熊野",
+    "ma_name": "熊野",
+    "prefecture_group": "三重県",
+    "original_area_codes": [
+      "0597",
+      "05979"
+    ],
+    "minimal_digit_prefixes": [
+      "05977",
+      "05978",
+      "05979"
+    ],
+    "shortest_question_code": "05977",
+    "source_row_ids": [
+      "05:71",
+      "05:72"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "三重県|松阪",
+    "ma_name": "松阪",
+    "prefecture_group": "三重県",
+    "original_area_codes": [
+      "0598"
+    ],
+    "minimal_digit_prefixes": [
+      "05982",
+      "05983",
+      "05984",
+      "05985",
+      "05986"
+    ],
+    "shortest_question_code": "05982",
+    "source_row_ids": [
+      "05:73"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "三重県|三瀬谷",
+    "ma_name": "三瀬谷",
+    "prefecture_group": "三重県",
+    "original_area_codes": [
+      "0598"
+    ],
+    "minimal_digit_prefixes": [
+      "05987",
+      "05988"
+    ],
+    "shortest_question_code": "05987",
+    "source_row_ids": [
+      "05:74"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "三重県|鳥羽",
+    "ma_name": "鳥羽",
+    "prefecture_group": "三重県",
+    "original_area_codes": [
+      "0599"
+    ],
+    "minimal_digit_prefixes": [
+      "05992",
+      "05993"
+    ],
+    "shortest_question_code": "05992",
+    "source_row_ids": [
+      "05:75"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "三重県|阿児",
+    "ma_name": "阿児",
+    "prefecture_group": "三重県",
+    "original_area_codes": [
+      "0599"
+    ],
+    "minimal_digit_prefixes": [
+      "05994",
+      "05995",
+      "05996",
+      "05997",
+      "05998"
+    ],
+    "shortest_question_code": "05994",
+    "source_row_ids": [
+      "05:76"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "大阪府|大阪",
+    "ma_name": "大阪",
+    "prefecture_group": "大阪府",
+    "original_area_codes": [
+      "06"
+    ],
+    "minimal_digit_prefixes": [
+      "06"
+    ],
+    "shortest_question_code": "06",
+    "source_row_ids": [
+      "0607:4"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "大阪府|富田林",
+    "ma_name": "富田林",
+    "prefecture_group": "大阪府",
+    "original_area_codes": [
+      "0721"
+    ],
+    "minimal_digit_prefixes": [
+      "0721"
+    ],
+    "shortest_question_code": "0721",
+    "source_row_ids": [
+      "0607:6"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "大阪府|堺",
+    "ma_name": "堺",
+    "prefecture_group": "大阪府",
+    "original_area_codes": [
+      "072"
+    ],
+    "minimal_digit_prefixes": [
+      "0722",
+      "07231",
+      "07232",
+      "07233",
+      "07234",
+      "07235",
+      "07236",
+      "07237"
+    ],
+    "shortest_question_code": "0722",
+    "source_row_ids": [
+      "0607:7"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "大阪府|岸和田",
+    "ma_name": "岸和田",
+    "prefecture_group": "大阪府",
+    "original_area_codes": [
+      "072"
+    ],
+    "minimal_digit_prefixes": [
+      "0724"
+    ],
+    "shortest_question_code": "0724",
+    "source_row_ids": [
+      "0607:8"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "大阪府|和泉",
+    "ma_name": "和泉",
+    "prefecture_group": "大阪府",
+    "original_area_codes": [
+      "0725"
+    ],
+    "minimal_digit_prefixes": [
+      "0725"
+    ],
+    "shortest_question_code": "0725",
+    "source_row_ids": [
+      "0607:9"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "大阪府|茨木",
+    "ma_name": "茨木",
+    "prefecture_group": "大阪府",
+    "original_area_codes": [
+      "072"
+    ],
+    "minimal_digit_prefixes": [
+      "0726"
+    ],
+    "shortest_question_code": "0726",
+    "source_row_ids": [
+      "0607:10"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "大阪府|池田",
+    "ma_name": "池田",
+    "prefecture_group": "大阪府",
+    "original_area_codes": [
+      "072"
+    ],
+    "minimal_digit_prefixes": [
+      "0727"
+    ],
+    "shortest_question_code": "0727",
+    "source_row_ids": [
+      "0607:11"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "大阪府|寝屋川",
+    "ma_name": "寝屋川",
+    "prefecture_group": "大阪府",
+    "original_area_codes": [
+      "072"
+    ],
+    "minimal_digit_prefixes": [
+      "0728",
+      "07230",
+      "07238",
+      "07239"
+    ],
+    "shortest_question_code": "0728",
+    "source_row_ids": [
+      "0607:12"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "大阪府|八尾",
+    "ma_name": "八尾",
+    "prefecture_group": "大阪府",
+    "original_area_codes": [
+      "072"
+    ],
+    "minimal_digit_prefixes": [
+      "0729"
+    ],
+    "shortest_question_code": "0729",
+    "source_row_ids": [
+      "0607:13"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "和歌山県|和歌山",
+    "ma_name": "和歌山",
+    "prefecture_group": "和歌山県",
+    "original_area_codes": [
+      "073"
+    ],
+    "minimal_digit_prefixes": [
+      "0734"
+    ],
+    "shortest_question_code": "0734",
+    "source_row_ids": [
+      "0607:17"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "和歌山県|新宮",
+    "ma_name": "新宮",
+    "prefecture_group": "和歌山県",
+    "original_area_codes": [
+      "0735"
+    ],
+    "minimal_digit_prefixes": [
+      "07352",
+      "07353",
+      "07354",
+      "07355"
+    ],
+    "shortest_question_code": "07352",
+    "source_row_ids": [
+      "0607:18"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "和歌山県|串本",
+    "ma_name": "串本",
+    "prefecture_group": "和歌山県",
+    "original_area_codes": [
+      "0735"
+    ],
+    "minimal_digit_prefixes": [
+      "07357",
+      "07358"
+    ],
+    "shortest_question_code": "07357",
+    "source_row_ids": [
+      "0607:19"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "和歌山県|和歌山橋本",
+    "ma_name": "和歌山橋本",
+    "prefecture_group": "和歌山県",
+    "original_area_codes": [
+      "0736"
+    ],
+    "minimal_digit_prefixes": [
+      "07362",
+      "07363",
+      "07364",
+      "07365"
+    ],
+    "shortest_question_code": "07362",
+    "source_row_ids": [
+      "0607:20"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "和歌山県|岩出",
+    "ma_name": "岩出",
+    "prefecture_group": "和歌山県",
+    "original_area_codes": [
+      "0736"
+    ],
+    "minimal_digit_prefixes": [
+      "07366",
+      "07367",
+      "07368"
+    ],
+    "shortest_question_code": "07366",
+    "source_row_ids": [
+      "0607:21"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "和歌山県|湯浅",
+    "ma_name": "湯浅",
+    "prefecture_group": "和歌山県",
+    "original_area_codes": [
+      "0737"
+    ],
+    "minimal_digit_prefixes": [
+      "0737"
+    ],
+    "shortest_question_code": "0737",
+    "source_row_ids": [
+      "0607:22"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "和歌山県|御坊",
+    "ma_name": "御坊",
+    "prefecture_group": "和歌山県",
+    "original_area_codes": [
+      "0738"
+    ],
+    "minimal_digit_prefixes": [
+      "0738"
+    ],
+    "shortest_question_code": "0738",
+    "source_row_ids": [
+      "0607:23"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "和歌山県|田辺",
+    "ma_name": "田辺",
+    "prefecture_group": "和歌山県",
+    "original_area_codes": [
+      "0739"
+    ],
+    "minimal_digit_prefixes": [
+      "0739"
+    ],
+    "shortest_question_code": "0739",
+    "source_row_ids": [
+      "0607:24"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "奈良県|奈良",
+    "ma_name": "奈良",
+    "prefecture_group": "奈良県",
+    "original_area_codes": [
+      "0742",
+      "0743"
+    ],
+    "minimal_digit_prefixes": [
+      "0742",
+      "0743"
+    ],
+    "shortest_question_code": "0742",
+    "source_row_ids": [
+      "0607:26",
+      "0607:27"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "奈良県|大和高田",
+    "ma_name": "大和高田",
+    "prefecture_group": "奈良県",
+    "original_area_codes": [
+      "0744",
+      "0745"
+    ],
+    "minimal_digit_prefixes": [
+      "0744",
+      "07452",
+      "07453",
+      "07454",
+      "07455",
+      "07456",
+      "07457"
+    ],
+    "shortest_question_code": "0744",
+    "source_row_ids": [
+      "0607:28",
+      "0607:29"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "奈良県|大和榛原",
+    "ma_name": "大和榛原",
+    "prefecture_group": "奈良県",
+    "original_area_codes": [
+      "0745"
+    ],
+    "minimal_digit_prefixes": [
+      "07458",
+      "07459"
+    ],
+    "shortest_question_code": "07458",
+    "source_row_ids": [
+      "0607:30"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "奈良県|吉野",
+    "ma_name": "吉野",
+    "prefecture_group": "奈良県",
+    "original_area_codes": [
+      "0746"
+    ],
+    "minimal_digit_prefixes": [
+      "07463",
+      "07464",
+      "07465"
+    ],
+    "shortest_question_code": "07463",
+    "source_row_ids": [
+      "0607:31"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "奈良県|十津川",
+    "ma_name": "十津川",
+    "prefecture_group": "奈良県",
+    "original_area_codes": [
+      "0746"
+    ],
+    "minimal_digit_prefixes": [
+      "07466"
+    ],
+    "shortest_question_code": "07466",
+    "source_row_ids": [
+      "0607:32"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "奈良県|上北山",
+    "ma_name": "上北山",
+    "prefecture_group": "奈良県",
+    "original_area_codes": [
+      "07468"
+    ],
+    "minimal_digit_prefixes": [
+      "07468"
+    ],
+    "shortest_question_code": "07468",
+    "source_row_ids": [
+      "0607:33"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "奈良県|五条",
+    "ma_name": "五条",
+    "prefecture_group": "奈良県",
+    "original_area_codes": [
+      "0747"
+    ],
+    "minimal_digit_prefixes": [
+      "07472",
+      "07473",
+      "07474"
+    ],
+    "shortest_question_code": "07472",
+    "source_row_ids": [
+      "0607:34"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "奈良県|下市",
+    "ma_name": "下市",
+    "prefecture_group": "奈良県",
+    "original_area_codes": [
+      "0747"
+    ],
+    "minimal_digit_prefixes": [
+      "07475",
+      "07476"
+    ],
+    "shortest_question_code": "07475",
+    "source_row_ids": [
+      "0607:35"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "滋賀県|今津",
+    "ma_name": "今津",
+    "prefecture_group": "滋賀県",
+    "original_area_codes": [
+      "0740"
+    ],
+    "minimal_digit_prefixes": [
+      "0740"
+    ],
+    "shortest_question_code": "0740",
+    "source_row_ids": [
+      "0607:37"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "滋賀県|八日市",
+    "ma_name": "八日市",
+    "prefecture_group": "滋賀県",
+    "original_area_codes": [
+      "0748"
+    ],
+    "minimal_digit_prefixes": [
+      "07482",
+      "07483",
+      "07484",
+      "07485"
+    ],
+    "shortest_question_code": "07482",
+    "source_row_ids": [
+      "0607:38"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "滋賀県|水口",
+    "ma_name": "水口",
+    "prefecture_group": "滋賀県",
+    "original_area_codes": [
+      "0748"
+    ],
+    "minimal_digit_prefixes": [
+      "07486",
+      "07487",
+      "07488"
+    ],
+    "shortest_question_code": "07486",
+    "source_row_ids": [
+      "0607:39"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "滋賀県|彦根",
+    "ma_name": "彦根",
+    "prefecture_group": "滋賀県",
+    "original_area_codes": [
+      "0749"
+    ],
+    "minimal_digit_prefixes": [
+      "07492",
+      "07493",
+      "07494"
+    ],
+    "shortest_question_code": "07492",
+    "source_row_ids": [
+      "0607:40"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "滋賀県|長浜",
+    "ma_name": "長浜",
+    "prefecture_group": "滋賀県",
+    "original_area_codes": [
+      "0749"
+    ],
+    "minimal_digit_prefixes": [
+      "07495",
+      "07496",
+      "07497",
+      "07498"
+    ],
+    "shortest_question_code": "07495",
+    "source_row_ids": [
+      "0607:41"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "滋賀県|大津",
+    "ma_name": "大津",
+    "prefecture_group": "滋賀県",
+    "original_area_codes": [
+      "077"
+    ],
+    "minimal_digit_prefixes": [
+      "0775"
+    ],
+    "shortest_question_code": "0775",
+    "source_row_ids": [
+      "0607:42"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "京都府|京都",
+    "ma_name": "京都",
+    "prefecture_group": "京都府",
+    "original_area_codes": [
+      "075"
+    ],
+    "minimal_digit_prefixes": [
+      "075"
+    ],
+    "shortest_question_code": "075",
+    "source_row_ids": [
+      "0607:44"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "京都府|亀岡",
+    "ma_name": "亀岡",
+    "prefecture_group": "京都府",
+    "original_area_codes": [
+      "0771"
+    ],
+    "minimal_digit_prefixes": [
+      "07712",
+      "07713",
+      "07714",
+      "07715"
+    ],
+    "shortest_question_code": "07712",
+    "source_row_ids": [
+      "0607:45"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "京都府|園部",
+    "ma_name": "園部",
+    "prefecture_group": "京都府",
+    "original_area_codes": [
+      "0771"
+    ],
+    "minimal_digit_prefixes": [
+      "07716",
+      "07717",
+      "07718"
+    ],
+    "shortest_question_code": "07716",
+    "source_row_ids": [
+      "0607:46"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "京都府|宮津",
+    "ma_name": "宮津",
+    "prefecture_group": "京都府",
+    "original_area_codes": [
+      "0772"
+    ],
+    "minimal_digit_prefixes": [
+      "07722",
+      "07723",
+      "07724",
+      "07725"
+    ],
+    "shortest_question_code": "07722",
+    "source_row_ids": [
+      "0607:47"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "京都府|峰山",
+    "ma_name": "峰山",
+    "prefecture_group": "京都府",
+    "original_area_codes": [
+      "0772"
+    ],
+    "minimal_digit_prefixes": [
+      "07726",
+      "07727",
+      "07728"
+    ],
+    "shortest_question_code": "07726",
+    "source_row_ids": [
+      "0607:48"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "京都府|福知山",
+    "ma_name": "福知山",
+    "prefecture_group": "京都府",
+    "original_area_codes": [
+      "0773"
+    ],
+    "minimal_digit_prefixes": [
+      "07732",
+      "07733",
+      "07734",
+      "07735"
+    ],
+    "shortest_question_code": "07732",
+    "source_row_ids": [
+      "0607:49"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "京都府|舞鶴",
+    "ma_name": "舞鶴",
+    "prefecture_group": "京都府",
+    "original_area_codes": [
+      "0773"
+    ],
+    "minimal_digit_prefixes": [
+      "07736",
+      "07737",
+      "07738"
+    ],
+    "shortest_question_code": "07736",
+    "source_row_ids": [
+      "0607:50"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "京都府|宇治",
+    "ma_name": "宇治",
+    "prefecture_group": "京都府",
+    "original_area_codes": [
+      "0774"
+    ],
+    "minimal_digit_prefixes": [
+      "0774"
+    ],
+    "shortest_question_code": "0774",
+    "source_row_ids": [
+      "0607:51"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "石川県|小松",
+    "ma_name": "小松",
+    "prefecture_group": "石川県",
+    "original_area_codes": [
+      "0761"
+    ],
+    "minimal_digit_prefixes": [
+      "07612",
+      "07613",
+      "07614",
+      "07615",
+      "07616"
+    ],
+    "shortest_question_code": "07612",
+    "source_row_ids": [
+      "0607:53"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "石川県|加賀",
+    "ma_name": "加賀",
+    "prefecture_group": "石川県",
+    "original_area_codes": [
+      "0761"
+    ],
+    "minimal_digit_prefixes": [
+      "07617",
+      "07618"
+    ],
+    "shortest_question_code": "07617",
+    "source_row_ids": [
+      "0607:54"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "石川県|金沢",
+    "ma_name": "金沢",
+    "prefecture_group": "石川県",
+    "original_area_codes": [
+      "076"
+    ],
+    "minimal_digit_prefixes": [
+      "0762"
+    ],
+    "shortest_question_code": "0762",
+    "source_row_ids": [
+      "0607:55"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "石川県|羽咋",
+    "ma_name": "羽咋",
+    "prefecture_group": "石川県",
+    "original_area_codes": [
+      "0767"
+    ],
+    "minimal_digit_prefixes": [
+      "07672",
+      "07673",
+      "07674"
+    ],
+    "shortest_question_code": "07672",
+    "source_row_ids": [
+      "0607:56"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "石川県|七尾",
+    "ma_name": "七尾",
+    "prefecture_group": "石川県",
+    "original_area_codes": [
+      "0767"
+    ],
+    "minimal_digit_prefixes": [
+      "07675",
+      "07676",
+      "07677",
+      "07678"
+    ],
+    "shortest_question_code": "07675",
+    "source_row_ids": [
+      "0607:57"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "石川県|輪島",
+    "ma_name": "輪島",
+    "prefecture_group": "石川県",
+    "original_area_codes": [
+      "0768"
+    ],
+    "minimal_digit_prefixes": [
+      "07682",
+      "07683",
+      "07684",
+      "07685"
+    ],
+    "shortest_question_code": "07682",
+    "source_row_ids": [
+      "0607:58"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "石川県|能都",
+    "ma_name": "能都",
+    "prefecture_group": "石川県",
+    "original_area_codes": [
+      "0768"
+    ],
+    "minimal_digit_prefixes": [
+      "07686",
+      "07687",
+      "07688"
+    ],
+    "shortest_question_code": "07686",
+    "source_row_ids": [
+      "0607:59"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "富山県|福野",
+    "ma_name": "福野",
+    "prefecture_group": "富山県",
+    "original_area_codes": [
+      "0763"
+    ],
+    "minimal_digit_prefixes": [
+      "0763"
+    ],
+    "shortest_question_code": "0763",
+    "source_row_ids": [
+      "0607:61"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "富山県|富山",
+    "ma_name": "富山",
+    "prefecture_group": "富山県",
+    "original_area_codes": [
+      "076"
+    ],
+    "minimal_digit_prefixes": [
+      "0764"
+    ],
+    "shortest_question_code": "0764",
+    "source_row_ids": [
+      "0607:62"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "富山県|魚津",
+    "ma_name": "魚津",
+    "prefecture_group": "富山県",
+    "original_area_codes": [
+      "0765"
+    ],
+    "minimal_digit_prefixes": [
+      "0765"
+    ],
+    "shortest_question_code": "0765",
+    "source_row_ids": [
+      "0607:63"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "富山県|高岡",
+    "ma_name": "高岡",
+    "prefecture_group": "富山県",
+    "original_area_codes": [
+      "0766"
+    ],
+    "minimal_digit_prefixes": [
+      "0766"
+    ],
+    "shortest_question_code": "0766",
+    "source_row_ids": [
+      "0607:64"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "福井県|敦賀",
+    "ma_name": "敦賀",
+    "prefecture_group": "福井県",
+    "original_area_codes": [
+      "0770"
+    ],
+    "minimal_digit_prefixes": [
+      "07702",
+      "07703",
+      "07704"
+    ],
+    "shortest_question_code": "07702",
+    "source_row_ids": [
+      "0607:66"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "福井県|小浜",
+    "ma_name": "小浜",
+    "prefecture_group": "福井県",
+    "original_area_codes": [
+      "0770"
+    ],
+    "minimal_digit_prefixes": [
+      "07705",
+      "07706",
+      "07707"
+    ],
+    "shortest_question_code": "07705",
+    "source_row_ids": [
+      "0607:67"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "福井県|福井",
+    "ma_name": "福井",
+    "prefecture_group": "福井県",
+    "original_area_codes": [
+      "0776"
+    ],
+    "minimal_digit_prefixes": [
+      "0776"
+    ],
+    "shortest_question_code": "0776",
+    "source_row_ids": [
+      "0607:68"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "福井県|武生",
+    "ma_name": "武生",
+    "prefecture_group": "福井県",
+    "original_area_codes": [
+      "0778"
+    ],
+    "minimal_digit_prefixes": [
+      "0778"
+    ],
+    "shortest_question_code": "0778",
+    "source_row_ids": [
+      "0607:69"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "福井県|大野",
+    "ma_name": "大野",
+    "prefecture_group": "福井県",
+    "original_area_codes": [
+      "0779"
+    ],
+    "minimal_digit_prefixes": [
+      "0779"
+    ],
+    "shortest_question_code": "0779",
+    "source_row_ids": [
+      "0607:70"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "兵庫県|神戸",
+    "ma_name": "神戸",
+    "prefecture_group": "兵庫県",
+    "original_area_codes": [
+      "078"
+    ],
+    "minimal_digit_prefixes": [
+      "078"
+    ],
+    "shortest_question_code": "078",
+    "source_row_ids": [
+      "0607:72"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "兵庫県|福崎",
+    "ma_name": "福崎",
+    "prefecture_group": "兵庫県",
+    "original_area_codes": [
+      "0790"
+    ],
+    "minimal_digit_prefixes": [
+      "07902",
+      "07903",
+      "07904",
+      "07905"
+    ],
+    "shortest_question_code": "07902",
+    "source_row_ids": [
+      "0607:73"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "兵庫県|播磨山崎",
+    "ma_name": "播磨山崎",
+    "prefecture_group": "兵庫県",
+    "original_area_codes": [
+      "0790"
+    ],
+    "minimal_digit_prefixes": [
+      "07906",
+      "07907",
+      "07908"
+    ],
+    "shortest_question_code": "07906",
+    "source_row_ids": [
+      "0607:74"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "兵庫県|相生",
+    "ma_name": "相生",
+    "prefecture_group": "兵庫県",
+    "original_area_codes": [
+      "0791"
+    ],
+    "minimal_digit_prefixes": [
+      "07912",
+      "07914",
+      "07915"
+    ],
+    "shortest_question_code": "07912",
+    "source_row_ids": [
+      "0607:75"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "兵庫県|竜野",
+    "ma_name": "竜野",
+    "prefecture_group": "兵庫県",
+    "original_area_codes": [
+      "0791"
+    ],
+    "minimal_digit_prefixes": [
+      "07916",
+      "07917"
+    ],
+    "shortest_question_code": "07916",
+    "source_row_ids": [
+      "0607:76"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "兵庫県|姫路",
+    "ma_name": "姫路",
+    "prefecture_group": "兵庫県",
+    "original_area_codes": [
+      "079"
+    ],
+    "minimal_digit_prefixes": [
+      "0792",
+      "0793"
+    ],
+    "shortest_question_code": "0792",
+    "source_row_ids": [
+      "0607:77"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "兵庫県|加古川",
+    "ma_name": "加古川",
+    "prefecture_group": "兵庫県",
+    "original_area_codes": [
+      "079"
+    ],
+    "minimal_digit_prefixes": [
+      "07940",
+      "07941",
+      "07942",
+      "07943",
+      "07944",
+      "07945",
+      "07949"
+    ],
+    "shortest_question_code": "07940",
+    "source_row_ids": [
+      "0607:78"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "兵庫県|三木",
+    "ma_name": "三木",
+    "prefecture_group": "兵庫県",
+    "original_area_codes": [
+      "0794"
+    ],
+    "minimal_digit_prefixes": [
+      "07946",
+      "07947",
+      "07948"
+    ],
+    "shortest_question_code": "07946",
+    "source_row_ids": [
+      "0607:79"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "兵庫県|西脇",
+    "ma_name": "西脇",
+    "prefecture_group": "兵庫県",
+    "original_area_codes": [
+      "0795"
+    ],
+    "minimal_digit_prefixes": [
+      "07952",
+      "07953",
+      "07954"
+    ],
+    "shortest_question_code": "07952",
+    "source_row_ids": [
+      "0607:80"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "兵庫県|三田",
+    "ma_name": "三田",
+    "prefecture_group": "兵庫県",
+    "original_area_codes": [
+      "079"
+    ],
+    "minimal_digit_prefixes": [
+      "07950",
+      "07955",
+      "07956",
+      "07959"
+    ],
+    "shortest_question_code": "07950",
+    "source_row_ids": [
+      "0607:81"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "兵庫県|丹波柏原",
+    "ma_name": "丹波柏原",
+    "prefecture_group": "兵庫県",
+    "original_area_codes": [
+      "0795"
+    ],
+    "minimal_digit_prefixes": [
+      "07957",
+      "07958"
+    ],
+    "shortest_question_code": "07957",
+    "source_row_ids": [
+      "0607:82"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "兵庫県|豊岡",
+    "ma_name": "豊岡",
+    "prefecture_group": "兵庫県",
+    "original_area_codes": [
+      "0796"
+    ],
+    "minimal_digit_prefixes": [
+      "07962",
+      "07963",
+      "07964",
+      "07965"
+    ],
+    "shortest_question_code": "07962",
+    "source_row_ids": [
+      "0607:83"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "兵庫県|八鹿",
+    "ma_name": "八鹿",
+    "prefecture_group": "兵庫県",
+    "original_area_codes": [
+      "079"
+    ],
+    "minimal_digit_prefixes": [
+      "07960",
+      "07966",
+      "07967"
+    ],
+    "shortest_question_code": "07960",
+    "source_row_ids": [
+      "0607:84"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "兵庫県|浜坂",
+    "ma_name": "浜坂",
+    "prefecture_group": "兵庫県",
+    "original_area_codes": [
+      "0796"
+    ],
+    "minimal_digit_prefixes": [
+      "07968",
+      "07969"
+    ],
+    "shortest_question_code": "07968",
+    "source_row_ids": [
+      "0607:85"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "兵庫県|西宮",
+    "ma_name": "西宮",
+    "prefecture_group": "兵庫県",
+    "original_area_codes": [
+      "0797",
+      "0798"
+    ],
+    "minimal_digit_prefixes": [
+      "0797",
+      "0798"
+    ],
+    "shortest_question_code": "0797",
+    "source_row_ids": [
+      "0607:86",
+      "0607:87"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "兵庫県|洲本",
+    "ma_name": "洲本",
+    "prefecture_group": "兵庫県",
+    "original_area_codes": [
+      "0799"
+    ],
+    "minimal_digit_prefixes": [
+      "07992",
+      "07993",
+      "07994",
+      "07995"
+    ],
+    "shortest_question_code": "07992",
+    "source_row_ids": [
+      "0607:88"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "兵庫県|津名",
+    "ma_name": "津名",
+    "prefecture_group": "兵庫県",
+    "original_area_codes": [
+      "0799"
+    ],
+    "minimal_digit_prefixes": [
+      "07996",
+      "07997",
+      "07998"
+    ],
+    "shortest_question_code": "07996",
+    "source_row_ids": [
+      "0607:89"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "広島県|広島",
+    "ma_name": "広島",
+    "prefecture_group": "広島県",
+    "original_area_codes": [
+      "082"
+    ],
+    "minimal_digit_prefixes": [
+      "0822",
+      "0825",
+      "0828",
+      "08290",
+      "08296",
+      "082921",
+      "082922",
+      "082923",
+      "082924",
+      "082925",
+      "082926",
+      "082927",
+      "082928",
+      "082929",
+      "082941",
+      "082942",
+      "082943"
+    ],
+    "shortest_question_code": "0822",
+    "source_row_ids": [
+      "08:7"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "広島県|呉",
+    "ma_name": "呉",
+    "prefecture_group": "広島県",
+    "original_area_codes": [
+      "0823"
+    ],
+    "minimal_digit_prefixes": [
+      "0823"
+    ],
+    "shortest_question_code": "0823",
+    "source_row_ids": [
+      "08:8"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "広島県|東広島",
+    "ma_name": "東広島",
+    "prefecture_group": "広島県",
+    "original_area_codes": [
+      "082"
+    ],
+    "minimal_digit_prefixes": [
+      "08240",
+      "08242",
+      "08243",
+      "08249"
+    ],
+    "shortest_question_code": "08240",
+    "source_row_ids": [
+      "08:9"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "広島県|三次",
+    "ma_name": "三次",
+    "prefecture_group": "広島県",
+    "original_area_codes": [
+      "0824"
+    ],
+    "minimal_digit_prefixes": [
+      "08244",
+      "08245",
+      "08246"
+    ],
+    "shortest_question_code": "08244",
+    "source_row_ids": [
+      "08:10"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "広島県|庄原",
+    "ma_name": "庄原",
+    "prefecture_group": "広島県",
+    "original_area_codes": [
+      "0824"
+    ],
+    "minimal_digit_prefixes": [
+      "08247",
+      "08248"
+    ],
+    "shortest_question_code": "08247",
+    "source_row_ids": [
+      "08:11"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "広島県|加計",
+    "ma_name": "加計",
+    "prefecture_group": "広島県",
+    "original_area_codes": [
+      "0826"
+    ],
+    "minimal_digit_prefixes": [
+      "08262",
+      "08263"
+    ],
+    "shortest_question_code": "08262",
+    "source_row_ids": [
+      "08:12"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "広島県|安芸吉田",
+    "ma_name": "安芸吉田",
+    "prefecture_group": "広島県",
+    "original_area_codes": [
+      "0826"
+    ],
+    "minimal_digit_prefixes": [
+      "08264",
+      "08265"
+    ],
+    "shortest_question_code": "08264",
+    "source_row_ids": [
+      "08:13"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "広島県|千代田",
+    "ma_name": "千代田",
+    "prefecture_group": "広島県",
+    "original_area_codes": [
+      "0826"
+    ],
+    "minimal_digit_prefixes": [
+      "08266",
+      "08267",
+      "08268"
+    ],
+    "shortest_question_code": "08266",
+    "source_row_ids": [
+      "08:14"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "広島県|廿日市",
+    "ma_name": "廿日市",
+    "prefecture_group": "広島県",
+    "original_area_codes": [
+      "0829"
+    ],
+    "minimal_digit_prefixes": [
+      "08293",
+      "08295",
+      "08297",
+      "08298",
+      "082920",
+      "082940",
+      "082944",
+      "082945"
+    ],
+    "shortest_question_code": "08293",
+    "source_row_ids": [
+      "08:15"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "広島県|因島",
+    "ma_name": "因島",
+    "prefecture_group": "広島県",
+    "original_area_codes": [
+      "0845"
+    ],
+    "minimal_digit_prefixes": [
+      "0845"
+    ],
+    "shortest_question_code": "0845",
+    "source_row_ids": [
+      "08:16"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "広島県|竹原",
+    "ma_name": "竹原",
+    "prefecture_group": "広島県",
+    "original_area_codes": [
+      "0846"
+    ],
+    "minimal_digit_prefixes": [
+      "08462",
+      "08463",
+      "08464"
+    ],
+    "shortest_question_code": "08462",
+    "source_row_ids": [
+      "08:17"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "広島県|木江",
+    "ma_name": "木江",
+    "prefecture_group": "広島県",
+    "original_area_codes": [
+      "0846"
+    ],
+    "minimal_digit_prefixes": [
+      "08467"
+    ],
+    "shortest_question_code": "08467",
+    "source_row_ids": [
+      "08:18"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "広島県|甲山",
+    "ma_name": "甲山",
+    "prefecture_group": "広島県",
+    "original_area_codes": [
+      "0847"
+    ],
+    "minimal_digit_prefixes": [
+      "08472",
+      "08473"
+    ],
+    "shortest_question_code": "08472",
+    "source_row_ids": [
+      "08:19"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "広島県|府中",
+    "ma_name": "府中",
+    "prefecture_group": "広島県",
+    "original_area_codes": [
+      "0847"
+    ],
+    "minimal_digit_prefixes": [
+      "08474",
+      "08475",
+      "08476"
+    ],
+    "shortest_question_code": "08474",
+    "source_row_ids": [
+      "08:20"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "広島県|東城",
+    "ma_name": "東城",
+    "prefecture_group": "広島県",
+    "original_area_codes": [
+      "0847",
+      "08477"
+    ],
+    "minimal_digit_prefixes": [
+      "08477",
+      "08478"
+    ],
+    "shortest_question_code": "08477",
+    "source_row_ids": [
+      "08:21",
+      "08:22"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "広島県|尾道",
+    "ma_name": "尾道",
+    "prefecture_group": "広島県",
+    "original_area_codes": [
+      "084",
+      "0848"
+    ],
+    "minimal_digit_prefixes": [
+      "0848",
+      "08490",
+      "084930",
+      "084933",
+      "084934",
+      "084935",
+      "084936",
+      "084937",
+      "084938",
+      "084939"
+    ],
+    "shortest_question_code": "0848",
+    "source_row_ids": [
+      "08:23",
+      "08:25"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "広島県|福山",
+    "ma_name": "福山",
+    "prefecture_group": "広島県",
+    "original_area_codes": [
+      "084"
+    ],
+    "minimal_digit_prefixes": [
+      "08491",
+      "08492",
+      "08494",
+      "08495",
+      "08496",
+      "08497",
+      "08498",
+      "08499",
+      "084931",
+      "084932"
+    ],
+    "shortest_question_code": "08491",
+    "source_row_ids": [
+      "08:24"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "山口県|柳井",
+    "ma_name": "柳井",
+    "prefecture_group": "山口県",
+    "original_area_codes": [
+      "0820"
+    ],
+    "minimal_digit_prefixes": [
+      "08202",
+      "08203",
+      "08204",
+      "08205",
+      "08206"
+    ],
+    "shortest_question_code": "08202",
+    "source_row_ids": [
+      "08:27"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "山口県|久賀",
+    "ma_name": "久賀",
+    "prefecture_group": "山口県",
+    "original_area_codes": [
+      "0820"
+    ],
+    "minimal_digit_prefixes": [
+      "08207"
+    ],
+    "shortest_question_code": "08207",
+    "source_row_ids": [
+      "08:28"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "山口県|岩国",
+    "ma_name": "岩国",
+    "prefecture_group": "山口県",
+    "original_area_codes": [
+      "0827"
+    ],
+    "minimal_digit_prefixes": [
+      "0827"
+    ],
+    "shortest_question_code": "0827",
+    "source_row_ids": [
+      "08:29"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "山口県|下関",
+    "ma_name": "下関",
+    "prefecture_group": "山口県",
+    "original_area_codes": [
+      "083"
+    ],
+    "minimal_digit_prefixes": [
+      "0832",
+      "08377",
+      "08378",
+      "083766",
+      "083767",
+      "083768"
+    ],
+    "shortest_question_code": "0832",
+    "source_row_ids": [
+      "08:30"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "山口県|下松",
+    "ma_name": "下松",
+    "prefecture_group": "山口県",
+    "original_area_codes": [
+      "0833"
+    ],
+    "minimal_digit_prefixes": [
+      "0833"
+    ],
+    "shortest_question_code": "0833",
+    "source_row_ids": [
+      "08:31"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "山口県|徳山",
+    "ma_name": "徳山",
+    "prefecture_group": "山口県",
+    "original_area_codes": [
+      "0834"
+    ],
+    "minimal_digit_prefixes": [
+      "0834"
+    ],
+    "shortest_question_code": "0834",
+    "source_row_ids": [
+      "08:32"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "山口県|防府",
+    "ma_name": "防府",
+    "prefecture_group": "山口県",
+    "original_area_codes": [
+      "0835"
+    ],
+    "minimal_digit_prefixes": [
+      "0835"
+    ],
+    "shortest_question_code": "0835",
+    "source_row_ids": [
+      "08:33"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "山口県|宇部",
+    "ma_name": "宇部",
+    "prefecture_group": "山口県",
+    "original_area_codes": [
+      "0836"
+    ],
+    "minimal_digit_prefixes": [
+      "08362",
+      "08363",
+      "08364",
+      "08365",
+      "08366",
+      "08367",
+      "08368",
+      "08369"
+    ],
+    "shortest_question_code": "08362",
+    "source_row_ids": [
+      "08:34"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "山口県|長門",
+    "ma_name": "長門",
+    "prefecture_group": "山口県",
+    "original_area_codes": [
+      "0837"
+    ],
+    "minimal_digit_prefixes": [
+      "08372",
+      "08373",
+      "08374"
+    ],
+    "shortest_question_code": "08372",
+    "source_row_ids": [
+      "08:35"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "山口県|美祢",
+    "ma_name": "美祢",
+    "prefecture_group": "山口県",
+    "original_area_codes": [
+      "0837"
+    ],
+    "minimal_digit_prefixes": [
+      "08375",
+      "083760",
+      "083761",
+      "083762",
+      "083763",
+      "083764",
+      "083765",
+      "083769"
+    ],
+    "shortest_question_code": "08375",
+    "source_row_ids": [
+      "08:36"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "山口県|萩",
+    "ma_name": "萩",
+    "prefecture_group": "山口県",
+    "original_area_codes": [
+      "0838"
+    ],
+    "minimal_digit_prefixes": [
+      "08382",
+      "08383",
+      "08384",
+      "08385"
+    ],
+    "shortest_question_code": "08382",
+    "source_row_ids": [
+      "08:37"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "山口県|田万川",
+    "ma_name": "田万川",
+    "prefecture_group": "山口県",
+    "original_area_codes": [
+      "08387",
+      "08388"
+    ],
+    "minimal_digit_prefixes": [
+      "08387",
+      "08388"
+    ],
+    "shortest_question_code": "08387",
+    "source_row_ids": [
+      "08:38",
+      "08:39"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "山口県|山口",
+    "ma_name": "山口",
+    "prefecture_group": "山口県",
+    "original_area_codes": [
+      "083",
+      "08396"
+    ],
+    "minimal_digit_prefixes": [
+      "0839",
+      "08360"
+    ],
+    "shortest_question_code": "0839",
+    "source_row_ids": [
+      "08:40",
+      "08:41"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "島根県|西郷",
+    "ma_name": "西郷",
+    "prefecture_group": "島根県",
+    "original_area_codes": [
+      "08512"
+    ],
+    "minimal_digit_prefixes": [
+      "08512"
+    ],
+    "shortest_question_code": "08512",
+    "source_row_ids": [
+      "08:43"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "島根県|海士",
+    "ma_name": "海士",
+    "prefecture_group": "島根県",
+    "original_area_codes": [
+      "08514"
+    ],
+    "minimal_digit_prefixes": [
+      "08514"
+    ],
+    "shortest_question_code": "08514",
+    "source_row_ids": [
+      "08:44"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "島根県|松江",
+    "ma_name": "松江",
+    "prefecture_group": "島根県",
+    "original_area_codes": [
+      "0852"
+    ],
+    "minimal_digit_prefixes": [
+      "0852"
+    ],
+    "shortest_question_code": "0852",
+    "source_row_ids": [
+      "08:45"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "島根県|出雲",
+    "ma_name": "出雲",
+    "prefecture_group": "島根県",
+    "original_area_codes": [
+      "0853"
+    ],
+    "minimal_digit_prefixes": [
+      "0853"
+    ],
+    "shortest_question_code": "0853",
+    "source_row_ids": [
+      "08:46"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "島根県|安来",
+    "ma_name": "安来",
+    "prefecture_group": "島根県",
+    "original_area_codes": [
+      "0854"
+    ],
+    "minimal_digit_prefixes": [
+      "08542",
+      "08543"
+    ],
+    "shortest_question_code": "08542",
+    "source_row_ids": [
+      "08:47"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "島根県|木次",
+    "ma_name": "木次",
+    "prefecture_group": "島根県",
+    "original_area_codes": [
+      "0854"
+    ],
+    "minimal_digit_prefixes": [
+      "08544",
+      "08545"
+    ],
+    "shortest_question_code": "08544",
+    "source_row_ids": [
+      "08:48"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "島根県|掛谷",
+    "ma_name": "掛谷",
+    "prefecture_group": "島根県",
+    "original_area_codes": [
+      "0854"
+    ],
+    "minimal_digit_prefixes": [
+      "08546",
+      "08547"
+    ],
+    "shortest_question_code": "08546",
+    "source_row_ids": [
+      "08:49"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "島根県|石見大田",
+    "ma_name": "石見大田",
+    "prefecture_group": "島根県",
+    "original_area_codes": [
+      "0854"
+    ],
+    "minimal_digit_prefixes": [
+      "08548",
+      "08549"
+    ],
+    "shortest_question_code": "08548",
+    "source_row_ids": [
+      "08:50"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "島根県|浜田",
+    "ma_name": "浜田",
+    "prefecture_group": "島根県",
+    "original_area_codes": [
+      "0855"
+    ],
+    "minimal_digit_prefixes": [
+      "08552",
+      "08553",
+      "08554"
+    ],
+    "shortest_question_code": "08552",
+    "source_row_ids": [
+      "08:51"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "島根県|江津",
+    "ma_name": "江津",
+    "prefecture_group": "島根県",
+    "original_area_codes": [
+      "0855"
+    ],
+    "minimal_digit_prefixes": [
+      "08555",
+      "08556"
+    ],
+    "shortest_question_code": "08555",
+    "source_row_ids": [
+      "08:52"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "島根県|川本",
+    "ma_name": "川本",
+    "prefecture_group": "島根県",
+    "original_area_codes": [
+      "0855"
+    ],
+    "minimal_digit_prefixes": [
+      "08557",
+      "08558",
+      "08559"
+    ],
+    "shortest_question_code": "08557",
+    "source_row_ids": [
+      "08:53"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "島根県|益田",
+    "ma_name": "益田",
+    "prefecture_group": "島根県",
+    "original_area_codes": [
+      "0856"
+    ],
+    "minimal_digit_prefixes": [
+      "08562",
+      "08563",
+      "08564",
+      "08565"
+    ],
+    "shortest_question_code": "08562",
+    "source_row_ids": [
+      "08:54"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "島根県|津和野",
+    "ma_name": "津和野",
+    "prefecture_group": "島根県",
+    "original_area_codes": [
+      "0856"
+    ],
+    "minimal_digit_prefixes": [
+      "08567",
+      "08568"
+    ],
+    "shortest_question_code": "08567",
+    "source_row_ids": [
+      "08:55"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "鳥取県|鳥取",
+    "ma_name": "鳥取",
+    "prefecture_group": "鳥取県",
+    "original_area_codes": [
+      "0857"
+    ],
+    "minimal_digit_prefixes": [
+      "0857"
+    ],
+    "shortest_question_code": "0857",
+    "source_row_ids": [
+      "08:57"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "鳥取県|倉吉",
+    "ma_name": "倉吉",
+    "prefecture_group": "鳥取県",
+    "original_area_codes": [
+      "0858"
+    ],
+    "minimal_digit_prefixes": [
+      "08582",
+      "08583",
+      "08584",
+      "08585",
+      "08586"
+    ],
+    "shortest_question_code": "08582",
+    "source_row_ids": [
+      "08:58"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "鳥取県|郡家",
+    "ma_name": "郡家",
+    "prefecture_group": "鳥取県",
+    "original_area_codes": [
+      "0858"
+    ],
+    "minimal_digit_prefixes": [
+      "08587",
+      "08588"
+    ],
+    "shortest_question_code": "08587",
+    "source_row_ids": [
+      "08:59"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "鳥取県|米子",
+    "ma_name": "米子",
+    "prefecture_group": "鳥取県",
+    "original_area_codes": [
+      "0859"
+    ],
+    "minimal_digit_prefixes": [
+      "08592",
+      "08593",
+      "08594",
+      "08595",
+      "08596"
+    ],
+    "shortest_question_code": "08592",
+    "source_row_ids": [
+      "08:60"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "鳥取県|根雨",
+    "ma_name": "根雨",
+    "prefecture_group": "鳥取県",
+    "original_area_codes": [
+      "0859"
+    ],
+    "minimal_digit_prefixes": [
+      "08597",
+      "08598"
+    ],
+    "shortest_question_code": "08597",
+    "source_row_ids": [
+      "08:61"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "岡山県|岡山",
+    "ma_name": "岡山",
+    "prefecture_group": "岡山県",
+    "original_area_codes": [
+      "086"
+    ],
+    "minimal_digit_prefixes": [],
+    "shortest_question_code": null,
+    "source_row_ids": [
+      "08:63"
+    ],
+    "has_unverified_assignments": true
+  },
+  {
+    "ma_key": "岡山県|玉野",
+    "ma_name": "玉野",
+    "prefecture_group": "岡山県",
+    "original_area_codes": [
+      "0863"
+    ],
+    "minimal_digit_prefixes": [],
+    "shortest_question_code": null,
+    "source_row_ids": [
+      "08:64"
+    ],
+    "has_unverified_assignments": true
+  },
+  {
+    "ma_key": "岡山県|倉敷",
+    "ma_name": "倉敷",
+    "prefecture_group": "岡山県",
+    "original_area_codes": [
+      "086"
+    ],
+    "minimal_digit_prefixes": [
+      "0864",
+      "08652",
+      "086552",
+      "086553"
+    ],
+    "shortest_question_code": "0864",
+    "source_row_ids": [
+      "08:65"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "岡山県|鴨方",
+    "ma_name": "鴨方",
+    "prefecture_group": "岡山県",
+    "original_area_codes": [
+      "0865"
+    ],
+    "minimal_digit_prefixes": [
+      "08654",
+      "086550",
+      "086551",
+      "086554",
+      "086555",
+      "086556",
+      "086557",
+      "086558",
+      "086559"
+    ],
+    "shortest_question_code": "08654",
+    "source_row_ids": [
+      "08:66"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "岡山県|笠岡",
+    "ma_name": "笠岡",
+    "prefecture_group": "岡山県",
+    "original_area_codes": [
+      "0865"
+    ],
+    "minimal_digit_prefixes": [
+      "08656",
+      "08657"
+    ],
+    "shortest_question_code": "08656",
+    "source_row_ids": [
+      "08:67"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "岡山県|高梁",
+    "ma_name": "高梁",
+    "prefecture_group": "岡山県",
+    "original_area_codes": [
+      "0866"
+    ],
+    "minimal_digit_prefixes": [
+      "08662",
+      "08664",
+      "08665"
+    ],
+    "shortest_question_code": "08662",
+    "source_row_ids": [
+      "08:68"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "岡山県|総社",
+    "ma_name": "総社",
+    "prefecture_group": "岡山県",
+    "original_area_codes": [
+      "0866"
+    ],
+    "minimal_digit_prefixes": [
+      "08663",
+      "08669"
+    ],
+    "shortest_question_code": "08663",
+    "source_row_ids": [
+      "08:69"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "岡山県|井原",
+    "ma_name": "井原",
+    "prefecture_group": "岡山県",
+    "original_area_codes": [
+      "0866"
+    ],
+    "minimal_digit_prefixes": [
+      "08666",
+      "08667",
+      "08668"
+    ],
+    "shortest_question_code": "08666",
+    "source_row_ids": [
+      "08:70"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "岡山県|加茂川",
+    "ma_name": "加茂川",
+    "prefecture_group": "岡山県",
+    "original_area_codes": [
+      "0867"
+    ],
+    "minimal_digit_prefixes": [
+      "08673",
+      "086725",
+      "086727"
+    ],
+    "shortest_question_code": "08673",
+    "source_row_ids": [
+      "08:71"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "岡山県|久世",
+    "ma_name": "久世",
+    "prefecture_group": "岡山県",
+    "original_area_codes": [
+      "0867"
+    ],
+    "minimal_digit_prefixes": [
+      "08674",
+      "08675",
+      "08676"
+    ],
+    "shortest_question_code": "08674",
+    "source_row_ids": [
+      "08:72"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "岡山県|新見",
+    "ma_name": "新見",
+    "prefecture_group": "岡山県",
+    "original_area_codes": [
+      "0867"
+    ],
+    "minimal_digit_prefixes": [
+      "08677",
+      "08678",
+      "08679"
+    ],
+    "shortest_question_code": "08677",
+    "source_row_ids": [
+      "08:73"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "岡山県|津山",
+    "ma_name": "津山",
+    "prefecture_group": "岡山県",
+    "original_area_codes": [
+      "0868"
+    ],
+    "minimal_digit_prefixes": [
+      "08682",
+      "08683",
+      "08684",
+      "08685",
+      "08686"
+    ],
+    "shortest_question_code": "08682",
+    "source_row_ids": [
+      "08:74"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "岡山県|美作",
+    "ma_name": "美作",
+    "prefecture_group": "岡山県",
+    "original_area_codes": [
+      "0868"
+    ],
+    "minimal_digit_prefixes": [
+      "08687",
+      "08688"
+    ],
+    "shortest_question_code": "08687",
+    "source_row_ids": [
+      "08:75"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "岡山県|邑久",
+    "ma_name": "邑久",
+    "prefecture_group": "岡山県",
+    "original_area_codes": [
+      "0869"
+    ],
+    "minimal_digit_prefixes": [
+      "08692",
+      "08693"
+    ],
+    "shortest_question_code": "08692",
+    "source_row_ids": [
+      "08:76"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "岡山県|赤磐",
+    "ma_name": "赤磐",
+    "prefecture_group": "岡山県",
+    "original_area_codes": [
+      "086"
+    ],
+    "minimal_digit_prefixes": [],
+    "shortest_question_code": null,
+    "source_row_ids": [
+      "08:77"
+    ],
+    "has_unverified_assignments": true
+  },
+  {
+    "ma_key": "岡山県|備前",
+    "ma_name": "備前",
+    "prefecture_group": "岡山県",
+    "original_area_codes": [
+      "0869"
+    ],
+    "minimal_digit_prefixes": [
+      "08696",
+      "08697",
+      "08698"
+    ],
+    "shortest_question_code": "08696",
+    "source_row_ids": [
+      "08:78"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "香川県|観音寺",
+    "ma_name": "観音寺",
+    "prefecture_group": "香川県",
+    "original_area_codes": [
+      "0875"
+    ],
+    "minimal_digit_prefixes": [
+      "0875"
+    ],
+    "shortest_question_code": "0875",
+    "source_row_ids": [
+      "08:80"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "香川県|丸亀",
+    "ma_name": "丸亀",
+    "prefecture_group": "香川県",
+    "original_area_codes": [
+      "0877"
+    ],
+    "minimal_digit_prefixes": [
+      "0877"
+    ],
+    "shortest_question_code": "0877",
+    "source_row_ids": [
+      "08:81"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "香川県|高松",
+    "ma_name": "高松",
+    "prefecture_group": "香川県",
+    "original_area_codes": [
+      "087"
+    ],
+    "minimal_digit_prefixes": [
+      "0878"
+    ],
+    "shortest_question_code": "0878",
+    "source_row_ids": [
+      "08:82"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "香川県|三本松",
+    "ma_name": "三本松",
+    "prefecture_group": "香川県",
+    "original_area_codes": [
+      "0879"
+    ],
+    "minimal_digit_prefixes": [
+      "08792",
+      "08793",
+      "08794",
+      "08795"
+    ],
+    "shortest_question_code": "08792",
+    "source_row_ids": [
+      "08:83"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "香川県|土庄",
+    "ma_name": "土庄",
+    "prefecture_group": "香川県",
+    "original_area_codes": [
+      "0879"
+    ],
+    "minimal_digit_prefixes": [
+      "08796",
+      "08797",
+      "08798"
+    ],
+    "shortest_question_code": "08796",
+    "source_row_ids": [
+      "08:84"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "徳島県|鴨島",
+    "ma_name": "鴨島",
+    "prefecture_group": "徳島県",
+    "original_area_codes": [
+      "0883"
+    ],
+    "minimal_digit_prefixes": [
+      "08832",
+      "08833",
+      "08834"
+    ],
+    "shortest_question_code": "08832",
+    "source_row_ids": [
+      "08:86"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "徳島県|脇町",
+    "ma_name": "脇町",
+    "prefecture_group": "徳島県",
+    "original_area_codes": [
+      "0883"
+    ],
+    "minimal_digit_prefixes": [
+      "08835",
+      "08836"
+    ],
+    "shortest_question_code": "08835",
+    "source_row_ids": [
+      "08:87"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "徳島県|阿波池田",
+    "ma_name": "阿波池田",
+    "prefecture_group": "徳島県",
+    "original_area_codes": [
+      "0883"
+    ],
+    "minimal_digit_prefixes": [
+      "08837",
+      "08838"
+    ],
+    "shortest_question_code": "08837",
+    "source_row_ids": [
+      "08:88"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "徳島県|阿南",
+    "ma_name": "阿南",
+    "prefecture_group": "徳島県",
+    "original_area_codes": [
+      "0884"
+    ],
+    "minimal_digit_prefixes": [
+      "08842",
+      "08843",
+      "08844"
+    ],
+    "shortest_question_code": "08842",
+    "source_row_ids": [
+      "08:89"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "徳島県|丹生谷",
+    "ma_name": "丹生谷",
+    "prefecture_group": "徳島県",
+    "original_area_codes": [
+      "0884"
+    ],
+    "minimal_digit_prefixes": [
+      "08845",
+      "08846"
+    ],
+    "shortest_question_code": "08845",
+    "source_row_ids": [
+      "08:90"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "徳島県|牟岐",
+    "ma_name": "牟岐",
+    "prefecture_group": "徳島県",
+    "original_area_codes": [
+      "0884"
+    ],
+    "minimal_digit_prefixes": [
+      "08847",
+      "08848"
+    ],
+    "shortest_question_code": "08847",
+    "source_row_ids": [
+      "08:91"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "徳島県|小松島",
+    "ma_name": "小松島",
+    "prefecture_group": "徳島県",
+    "original_area_codes": [
+      "0885"
+    ],
+    "minimal_digit_prefixes": [
+      "0885"
+    ],
+    "shortest_question_code": "0885",
+    "source_row_ids": [
+      "08:92"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "徳島県|徳島",
+    "ma_name": "徳島",
+    "prefecture_group": "徳島県",
+    "original_area_codes": [
+      "088"
+    ],
+    "minimal_digit_prefixes": [
+      "0886"
+    ],
+    "shortest_question_code": "0886",
+    "source_row_ids": [
+      "08:93"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "高知県|窪川",
+    "ma_name": "窪川",
+    "prefecture_group": "高知県",
+    "original_area_codes": [
+      "0880"
+    ],
+    "minimal_digit_prefixes": [
+      "08802"
+    ],
+    "shortest_question_code": "08802",
+    "source_row_ids": [
+      "08:95"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "高知県|土佐中村",
+    "ma_name": "土佐中村",
+    "prefecture_group": "高知県",
+    "original_area_codes": [
+      "0880"
+    ],
+    "minimal_digit_prefixes": [
+      "08803",
+      "08804",
+      "08805"
+    ],
+    "shortest_question_code": "08803",
+    "source_row_ids": [
+      "08:96"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "高知県|宿毛",
+    "ma_name": "宿毛",
+    "prefecture_group": "高知県",
+    "original_area_codes": [
+      "0880"
+    ],
+    "minimal_digit_prefixes": [
+      "08806",
+      "08807"
+    ],
+    "shortest_question_code": "08806",
+    "source_row_ids": [
+      "08:97"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "高知県|土佐清水",
+    "ma_name": "土佐清水",
+    "prefecture_group": "高知県",
+    "original_area_codes": [
+      "0880"
+    ],
+    "minimal_digit_prefixes": [
+      "08808"
+    ],
+    "shortest_question_code": "08808",
+    "source_row_ids": [
+      "08:98"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "高知県|室戸",
+    "ma_name": "室戸",
+    "prefecture_group": "高知県",
+    "original_area_codes": [
+      "0887"
+    ],
+    "minimal_digit_prefixes": [
+      "08872",
+      "08879"
+    ],
+    "shortest_question_code": "08872",
+    "source_row_ids": [
+      "08:99"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "高知県|安芸",
+    "ma_name": "安芸",
+    "prefecture_group": "高知県",
+    "original_area_codes": [
+      "0887"
+    ],
+    "minimal_digit_prefixes": [
+      "08873",
+      "08874"
+    ],
+    "shortest_question_code": "08873",
+    "source_row_ids": [
+      "08:100"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "高知県|土佐山田",
+    "ma_name": "土佐山田",
+    "prefecture_group": "高知県",
+    "original_area_codes": [
+      "0887"
+    ],
+    "minimal_digit_prefixes": [
+      "08875",
+      "08876"
+    ],
+    "shortest_question_code": "08875",
+    "source_row_ids": [
+      "08:101"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "高知県|嶺北",
+    "ma_name": "嶺北",
+    "prefecture_group": "高知県",
+    "original_area_codes": [
+      "0887"
+    ],
+    "minimal_digit_prefixes": [
+      "08877",
+      "08878"
+    ],
+    "shortest_question_code": "08877",
+    "source_row_ids": [
+      "08:102"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "高知県|高知",
+    "ma_name": "高知",
+    "prefecture_group": "高知県",
+    "original_area_codes": [
+      "088"
+    ],
+    "minimal_digit_prefixes": [
+      "0888"
+    ],
+    "shortest_question_code": "0888",
+    "source_row_ids": [
+      "08:103"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "高知県|佐川",
+    "ma_name": "佐川",
+    "prefecture_group": "高知県",
+    "original_area_codes": [
+      "0889"
+    ],
+    "minimal_digit_prefixes": [
+      "08892",
+      "08893"
+    ],
+    "shortest_question_code": "08892",
+    "source_row_ids": [
+      "08:104"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "高知県|須崎",
+    "ma_name": "須崎",
+    "prefecture_group": "高知県",
+    "original_area_codes": [
+      "0889"
+    ],
+    "minimal_digit_prefixes": [
+      "08894",
+      "08895",
+      "08896"
+    ],
+    "shortest_question_code": "08894",
+    "source_row_ids": [
+      "08:105"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "愛媛県|久万",
+    "ma_name": "久万",
+    "prefecture_group": "愛媛県",
+    "original_area_codes": [
+      "0892"
+    ],
+    "minimal_digit_prefixes": [
+      "0892"
+    ],
+    "shortest_question_code": "0892",
+    "source_row_ids": [
+      "08:107"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "愛媛県|大洲",
+    "ma_name": "大洲",
+    "prefecture_group": "愛媛県",
+    "original_area_codes": [
+      "0893"
+    ],
+    "minimal_digit_prefixes": [
+      "0893"
+    ],
+    "shortest_question_code": "0893",
+    "source_row_ids": [
+      "08:108"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "愛媛県|八幡浜",
+    "ma_name": "八幡浜",
+    "prefecture_group": "愛媛県",
+    "original_area_codes": [
+      "0894"
+    ],
+    "minimal_digit_prefixes": [
+      "08942",
+      "08943",
+      "08944",
+      "08945"
+    ],
+    "shortest_question_code": "08942",
+    "source_row_ids": [
+      "08:109"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "愛媛県|宇和",
+    "ma_name": "宇和",
+    "prefecture_group": "愛媛県",
+    "original_area_codes": [
+      "0894"
+    ],
+    "minimal_digit_prefixes": [
+      "08946",
+      "08947",
+      "08948"
+    ],
+    "shortest_question_code": "08946",
+    "source_row_ids": [
+      "08:110"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "愛媛県|宇和島",
+    "ma_name": "宇和島",
+    "prefecture_group": "愛媛県",
+    "original_area_codes": [
+      "0895"
+    ],
+    "minimal_digit_prefixes": [
+      "08952",
+      "08953",
+      "08954",
+      "08955",
+      "08956"
+    ],
+    "shortest_question_code": "08952",
+    "source_row_ids": [
+      "08:111"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "愛媛県|御荘",
+    "ma_name": "御荘",
+    "prefecture_group": "愛媛県",
+    "original_area_codes": [
+      "0895"
+    ],
+    "minimal_digit_prefixes": [
+      "08957",
+      "08958"
+    ],
+    "shortest_question_code": "08957",
+    "source_row_ids": [
+      "08:112"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "愛媛県|伊予三島",
+    "ma_name": "伊予三島",
+    "prefecture_group": "愛媛県",
+    "original_area_codes": [
+      "0896"
+    ],
+    "minimal_digit_prefixes": [
+      "0896"
+    ],
+    "shortest_question_code": "0896",
+    "source_row_ids": [
+      "08:113"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "愛媛県|新居浜",
+    "ma_name": "新居浜",
+    "prefecture_group": "愛媛県",
+    "original_area_codes": [
+      "0897"
+    ],
+    "minimal_digit_prefixes": [
+      "08972",
+      "08973",
+      "08974",
+      "08975",
+      "08976"
+    ],
+    "shortest_question_code": "08972",
+    "source_row_ids": [
+      "08:114"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "愛媛県|伯方",
+    "ma_name": "伯方",
+    "prefecture_group": "愛媛県",
+    "original_area_codes": [
+      "0897"
+    ],
+    "minimal_digit_prefixes": [
+      "08977",
+      "08978"
+    ],
+    "shortest_question_code": "08977",
+    "source_row_ids": [
+      "08:115"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "愛媛県|今治",
+    "ma_name": "今治",
+    "prefecture_group": "愛媛県",
+    "original_area_codes": [
+      "0898"
+    ],
+    "minimal_digit_prefixes": [
+      "0898"
+    ],
+    "shortest_question_code": "0898",
+    "source_row_ids": [
+      "08:116"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "愛媛県|松山",
+    "ma_name": "松山",
+    "prefecture_group": "愛媛県",
+    "original_area_codes": [
+      "089"
+    ],
+    "minimal_digit_prefixes": [
+      "0899"
+    ],
+    "shortest_question_code": "0899",
+    "source_row_ids": [
+      "08:117"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "福岡県|福岡",
+    "ma_name": "福岡",
+    "prefecture_group": "福岡県",
+    "original_area_codes": [
+      "092"
+    ],
+    "minimal_digit_prefixes": [
+      "0922",
+      "0924",
+      "0925",
+      "0926",
+      "0927",
+      "0928",
+      "0929",
+      "09230",
+      "09231",
+      "09234",
+      "09235",
+      "09236",
+      "09237",
+      "09238",
+      "09239"
+    ],
+    "shortest_question_code": "0922",
+    "source_row_ids": [
+      "09:8"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "福岡県|前原",
+    "ma_name": "前原",
+    "prefecture_group": "福岡県",
+    "original_area_codes": [
+      "092"
+    ],
+    "minimal_digit_prefixes": [
+      "09232",
+      "09233"
+    ],
+    "shortest_question_code": "09232",
+    "source_row_ids": [
+      "09:9"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "福岡県|行橋",
+    "ma_name": "行橋",
+    "prefecture_group": "福岡県",
+    "original_area_codes": [
+      "0930"
+    ],
+    "minimal_digit_prefixes": [
+      "0930"
+    ],
+    "shortest_question_code": "0930",
+    "source_row_ids": [
+      "09:10"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "福岡県|北九州",
+    "ma_name": "北九州",
+    "prefecture_group": "福岡県",
+    "original_area_codes": [
+      "093"
+    ],
+    "minimal_digit_prefixes": [
+      "0932",
+      "0933",
+      "0934",
+      "0935",
+      "0936",
+      "0937",
+      "0938",
+      "0939"
+    ],
+    "shortest_question_code": "0932",
+    "source_row_ids": [
+      "09:11"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "福岡県|宗像",
+    "ma_name": "宗像",
+    "prefecture_group": "福岡県",
+    "original_area_codes": [
+      "0940"
+    ],
+    "minimal_digit_prefixes": [
+      "0940"
+    ],
+    "shortest_question_code": "0940",
+    "source_row_ids": [
+      "09:12"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "福岡県|久留米",
+    "ma_name": "久留米",
+    "prefecture_group": "福岡県",
+    "original_area_codes": [
+      "0942"
+    ],
+    "minimal_digit_prefixes": [
+      "0942"
+    ],
+    "shortest_question_code": "0942",
+    "source_row_ids": [
+      "09:13"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "福岡県|八女",
+    "ma_name": "八女",
+    "prefecture_group": "福岡県",
+    "original_area_codes": [
+      "0943"
+    ],
+    "minimal_digit_prefixes": [
+      "09432",
+      "09433",
+      "09434",
+      "09435"
+    ],
+    "shortest_question_code": "09432",
+    "source_row_ids": [
+      "09:14"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "福岡県|田主丸",
+    "ma_name": "田主丸",
+    "prefecture_group": "福岡県",
+    "original_area_codes": [
+      "0943"
+    ],
+    "minimal_digit_prefixes": [
+      "09437",
+      "09438"
+    ],
+    "shortest_question_code": "09437",
+    "source_row_ids": [
+      "09:15"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "福岡県|瀬高",
+    "ma_name": "瀬高",
+    "prefecture_group": "福岡県",
+    "original_area_codes": [
+      "0944"
+    ],
+    "minimal_digit_prefixes": [
+      "0944"
+    ],
+    "shortest_question_code": "0944",
+    "source_row_ids": [
+      "09:16"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "福岡県|甘木",
+    "ma_name": "甘木",
+    "prefecture_group": "福岡県",
+    "original_area_codes": [
+      "0946"
+    ],
+    "minimal_digit_prefixes": [
+      "0946"
+    ],
+    "shortest_question_code": "0946",
+    "source_row_ids": [
+      "09:17"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "福岡県|田川",
+    "ma_name": "田川",
+    "prefecture_group": "福岡県",
+    "original_area_codes": [
+      "0947"
+    ],
+    "minimal_digit_prefixes": [
+      "0947"
+    ],
+    "shortest_question_code": "0947",
+    "source_row_ids": [
+      "09:18"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "福岡県|飯塚",
+    "ma_name": "飯塚",
+    "prefecture_group": "福岡県",
+    "original_area_codes": [
+      "0948"
+    ],
+    "minimal_digit_prefixes": [
+      "0948"
+    ],
+    "shortest_question_code": "0948",
+    "source_row_ids": [
+      "09:19"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "福岡県|直方",
+    "ma_name": "直方",
+    "prefecture_group": "福岡県",
+    "original_area_codes": [
+      "0949",
+      "09496"
+    ],
+    "minimal_digit_prefixes": [
+      "0949"
+    ],
+    "shortest_question_code": "0949",
+    "source_row_ids": [
+      "09:20",
+      "09:21"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "佐賀県|佐賀",
+    "ma_name": "佐賀",
+    "prefecture_group": "佐賀県",
+    "original_area_codes": [
+      "0952"
+    ],
+    "minimal_digit_prefixes": [
+      "0952"
+    ],
+    "shortest_question_code": "0952",
+    "source_row_ids": [
+      "09:23"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "佐賀県|武雄",
+    "ma_name": "武雄",
+    "prefecture_group": "佐賀県",
+    "original_area_codes": [
+      "0954"
+    ],
+    "minimal_digit_prefixes": [
+      "09542",
+      "09543",
+      "09544"
+    ],
+    "shortest_question_code": "09542",
+    "source_row_ids": [
+      "09:24"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "佐賀県|鹿島",
+    "ma_name": "鹿島",
+    "prefecture_group": "佐賀県",
+    "original_area_codes": [
+      "0954"
+    ],
+    "minimal_digit_prefixes": [
+      "09546",
+      "09547"
+    ],
+    "shortest_question_code": "09546",
+    "source_row_ids": [
+      "09:25"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "佐賀県|伊万里",
+    "ma_name": "伊万里",
+    "prefecture_group": "佐賀県",
+    "original_area_codes": [
+      "0955"
+    ],
+    "minimal_digit_prefixes": [
+      "09552",
+      "09553",
+      "09554"
+    ],
+    "shortest_question_code": "09552",
+    "source_row_ids": [
+      "09:26"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "佐賀県|唐津",
+    "ma_name": "唐津",
+    "prefecture_group": "佐賀県",
+    "original_area_codes": [
+      "0955"
+    ],
+    "minimal_digit_prefixes": [
+      "09555",
+      "09556",
+      "09557",
+      "09558"
+    ],
+    "shortest_question_code": "09555",
+    "source_row_ids": [
+      "09:27"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "長崎県|郷ノ浦",
+    "ma_name": "郷ノ浦",
+    "prefecture_group": "長崎県",
+    "original_area_codes": [
+      "0920"
+    ],
+    "minimal_digit_prefixes": [
+      "09204"
+    ],
+    "shortest_question_code": "09204",
+    "source_row_ids": [
+      "09:29"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "長崎県|厳原",
+    "ma_name": "厳原",
+    "prefecture_group": "長崎県",
+    "original_area_codes": [
+      "0920"
+    ],
+    "minimal_digit_prefixes": [
+      "09205"
+    ],
+    "shortest_question_code": "09205",
+    "source_row_ids": [
+      "09:30"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "長崎県|対馬佐賀",
+    "ma_name": "対馬佐賀",
+    "prefecture_group": "長崎県",
+    "original_area_codes": [
+      "0920"
+    ],
+    "minimal_digit_prefixes": [
+      "09208"
+    ],
+    "shortest_question_code": "09208",
+    "source_row_ids": [
+      "09:31"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "長崎県|平戸",
+    "ma_name": "平戸",
+    "prefecture_group": "長崎県",
+    "original_area_codes": [
+      "0950"
+    ],
+    "minimal_digit_prefixes": [
+      "0950"
+    ],
+    "shortest_question_code": "0950",
+    "source_row_ids": [
+      "09:32"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "長崎県|佐世保",
+    "ma_name": "佐世保",
+    "prefecture_group": "長崎県",
+    "original_area_codes": [
+      "0956"
+    ],
+    "minimal_digit_prefixes": [
+      "0956"
+    ],
+    "shortest_question_code": "0956",
+    "source_row_ids": [
+      "09:33"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "長崎県|諌早",
+    "ma_name": "諌早",
+    "prefecture_group": "長崎県",
+    "original_area_codes": [
+      "0957"
+    ],
+    "minimal_digit_prefixes": [
+      "09572",
+      "09573",
+      "09574",
+      "09575"
+    ],
+    "shortest_question_code": "09572",
+    "source_row_ids": [
+      "09:34"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "長崎県|島原",
+    "ma_name": "島原",
+    "prefecture_group": "長崎県",
+    "original_area_codes": [
+      "0957"
+    ],
+    "minimal_digit_prefixes": [
+      "09576",
+      "09577",
+      "09578"
+    ],
+    "shortest_question_code": "09576",
+    "source_row_ids": [
+      "09:35"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "長崎県|長崎",
+    "ma_name": "長崎",
+    "prefecture_group": "長崎県",
+    "original_area_codes": [
+      "095"
+    ],
+    "minimal_digit_prefixes": [
+      "0958"
+    ],
+    "shortest_question_code": "0958",
+    "source_row_ids": [
+      "09:36"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "長崎県|大瀬戸",
+    "ma_name": "大瀬戸",
+    "prefecture_group": "長崎県",
+    "original_area_codes": [
+      "0959"
+    ],
+    "minimal_digit_prefixes": [
+      "09592",
+      "09593",
+      "09599"
+    ],
+    "shortest_question_code": "09592",
+    "source_row_ids": [
+      "09:37"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "長崎県|有川",
+    "ma_name": "有川",
+    "prefecture_group": "長崎県",
+    "original_area_codes": [
+      "0959"
+    ],
+    "minimal_digit_prefixes": [
+      "09594",
+      "09595"
+    ],
+    "shortest_question_code": "09594",
+    "source_row_ids": [
+      "09:38"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "長崎県|福江",
+    "ma_name": "福江",
+    "prefecture_group": "長崎県",
+    "original_area_codes": [
+      "0959"
+    ],
+    "minimal_digit_prefixes": [
+      "09596",
+      "09597",
+      "09598"
+    ],
+    "shortest_question_code": "09596",
+    "source_row_ids": [
+      "09:39"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "熊本県|熊本",
+    "ma_name": "熊本",
+    "prefecture_group": "熊本県",
+    "original_area_codes": [
+      "096"
+    ],
+    "minimal_digit_prefixes": [
+      "0962",
+      "0963"
+    ],
+    "shortest_question_code": "0962",
+    "source_row_ids": [
+      "09:41"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "熊本県|松橋",
+    "ma_name": "松橋",
+    "prefecture_group": "熊本県",
+    "original_area_codes": [
+      "0964"
+    ],
+    "minimal_digit_prefixes": [
+      "0964"
+    ],
+    "shortest_question_code": "0964",
+    "source_row_ids": [
+      "09:42"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "熊本県|八代",
+    "ma_name": "八代",
+    "prefecture_group": "熊本県",
+    "original_area_codes": [
+      "0965"
+    ],
+    "minimal_digit_prefixes": [
+      "0965"
+    ],
+    "shortest_question_code": "0965",
+    "source_row_ids": [
+      "09:43"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "熊本県|人吉",
+    "ma_name": "人吉",
+    "prefecture_group": "熊本県",
+    "original_area_codes": [
+      "0966"
+    ],
+    "minimal_digit_prefixes": [
+      "09662",
+      "09663",
+      "09664",
+      "09665"
+    ],
+    "shortest_question_code": "09662",
+    "source_row_ids": [
+      "09:44"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "熊本県|水俣",
+    "ma_name": "水俣",
+    "prefecture_group": "熊本県",
+    "original_area_codes": [
+      "0966"
+    ],
+    "minimal_digit_prefixes": [
+      "09666",
+      "09667",
+      "09668"
+    ],
+    "shortest_question_code": "09666",
+    "source_row_ids": [
+      "09:45"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "熊本県|熊本一の宮",
+    "ma_name": "熊本一の宮",
+    "prefecture_group": "熊本県",
+    "original_area_codes": [
+      "0967"
+    ],
+    "minimal_digit_prefixes": [
+      "09672",
+      "09673",
+      "09674",
+      "09675"
+    ],
+    "shortest_question_code": "09672",
+    "source_row_ids": [
+      "09:46"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "熊本県|高森",
+    "ma_name": "高森",
+    "prefecture_group": "熊本県",
+    "original_area_codes": [
+      "0967"
+    ],
+    "minimal_digit_prefixes": [
+      "09676",
+      "09679"
+    ],
+    "shortest_question_code": "09676",
+    "source_row_ids": [
+      "09:47"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "熊本県|矢部",
+    "ma_name": "矢部",
+    "prefecture_group": "熊本県",
+    "original_area_codes": [
+      "0967"
+    ],
+    "minimal_digit_prefixes": [
+      "09677",
+      "09678"
+    ],
+    "shortest_question_code": "09677",
+    "source_row_ids": [
+      "09:48"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "熊本県|山鹿",
+    "ma_name": "山鹿",
+    "prefecture_group": "熊本県",
+    "original_area_codes": [
+      "0968"
+    ],
+    "minimal_digit_prefixes": [
+      "09682",
+      "09683",
+      "09684"
+    ],
+    "shortest_question_code": "09682",
+    "source_row_ids": [
+      "09:49"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "熊本県|玉名",
+    "ma_name": "玉名",
+    "prefecture_group": "熊本県",
+    "original_area_codes": [
+      "0968"
+    ],
+    "minimal_digit_prefixes": [
+      "09685",
+      "09686",
+      "09687",
+      "09688"
+    ],
+    "shortest_question_code": "09685",
+    "source_row_ids": [
+      "09:50"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "熊本県|天草",
+    "ma_name": "天草",
+    "prefecture_group": "熊本県",
+    "original_area_codes": [
+      "0969"
+    ],
+    "minimal_digit_prefixes": [
+      "0969"
+    ],
+    "shortest_question_code": "0969",
+    "source_row_ids": [
+      "09:51"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "大分県|佐伯",
+    "ma_name": "佐伯",
+    "prefecture_group": "大分県",
+    "original_area_codes": [
+      "0972"
+    ],
+    "minimal_digit_prefixes": [
+      "09722",
+      "09723",
+      "09724",
+      "09725"
+    ],
+    "shortest_question_code": "09722",
+    "source_row_ids": [
+      "09:53"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "大分県|臼杵",
+    "ma_name": "臼杵",
+    "prefecture_group": "大分県",
+    "original_area_codes": [
+      "0972"
+    ],
+    "minimal_digit_prefixes": [
+      "09726",
+      "09727",
+      "09728"
+    ],
+    "shortest_question_code": "09726",
+    "source_row_ids": [
+      "09:54"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "大分県|日田",
+    "ma_name": "日田",
+    "prefecture_group": "大分県",
+    "original_area_codes": [
+      "0973"
+    ],
+    "minimal_digit_prefixes": [
+      "09732",
+      "09733",
+      "09734",
+      "09735"
+    ],
+    "shortest_question_code": "09732",
+    "source_row_ids": [
+      "09:55"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "大分県|玖珠",
+    "ma_name": "玖珠",
+    "prefecture_group": "大分県",
+    "original_area_codes": [
+      "0973"
+    ],
+    "minimal_digit_prefixes": [
+      "09736",
+      "09737",
+      "09738"
+    ],
+    "shortest_question_code": "09736",
+    "source_row_ids": [
+      "09:56"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "大分県|三重",
+    "ma_name": "三重",
+    "prefecture_group": "大分県",
+    "original_area_codes": [
+      "0974"
+    ],
+    "minimal_digit_prefixes": [
+      "09742",
+      "09743",
+      "09744"
+    ],
+    "shortest_question_code": "09742",
+    "source_row_ids": [
+      "09:57"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "大分県|竹田",
+    "ma_name": "竹田",
+    "prefecture_group": "大分県",
+    "original_area_codes": [
+      "0974"
+    ],
+    "minimal_digit_prefixes": [
+      "09746",
+      "09747"
+    ],
+    "shortest_question_code": "09746",
+    "source_row_ids": [
+      "09:58"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "大分県|大分",
+    "ma_name": "大分",
+    "prefecture_group": "大分県",
+    "original_area_codes": [
+      "097"
+    ],
+    "minimal_digit_prefixes": [
+      "0975"
+    ],
+    "shortest_question_code": "0975",
+    "source_row_ids": [
+      "09:59"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "大分県|別府",
+    "ma_name": "別府",
+    "prefecture_group": "大分県",
+    "original_area_codes": [
+      "0977"
+    ],
+    "minimal_digit_prefixes": [
+      "0977"
+    ],
+    "shortest_question_code": "0977",
+    "source_row_ids": [
+      "09:60"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "大分県|豊後高田",
+    "ma_name": "豊後高田",
+    "prefecture_group": "大分県",
+    "original_area_codes": [
+      "0978"
+    ],
+    "minimal_digit_prefixes": [
+      "09782",
+      "09783",
+      "09784",
+      "09785"
+    ],
+    "shortest_question_code": "09782",
+    "source_row_ids": [
+      "09:61"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "大分県|杵築",
+    "ma_name": "杵築",
+    "prefecture_group": "大分県",
+    "original_area_codes": [
+      "0978"
+    ],
+    "minimal_digit_prefixes": [
+      "09786",
+      "09789"
+    ],
+    "shortest_question_code": "09786",
+    "source_row_ids": [
+      "09:62"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "大分県|国東",
+    "ma_name": "国東",
+    "prefecture_group": "大分県",
+    "original_area_codes": [
+      "0978"
+    ],
+    "minimal_digit_prefixes": [
+      "09787",
+      "09788"
+    ],
+    "shortest_question_code": "09787",
+    "source_row_ids": [
+      "09:63"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "大分県|中津",
+    "ma_name": "中津",
+    "prefecture_group": "大分県",
+    "original_area_codes": [
+      "0979"
+    ],
+    "minimal_digit_prefixes": [
+      "0979"
+    ],
+    "shortest_question_code": "0979",
+    "source_row_ids": [
+      "09:64"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "宮崎県|延岡",
+    "ma_name": "延岡",
+    "prefecture_group": "宮崎県",
+    "original_area_codes": [
+      "0982"
+    ],
+    "minimal_digit_prefixes": [
+      "09822",
+      "09823",
+      "09824",
+      "09829"
+    ],
+    "shortest_question_code": "09822",
+    "source_row_ids": [
+      "09:66"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "宮崎県|日向",
+    "ma_name": "日向",
+    "prefecture_group": "宮崎県",
+    "original_area_codes": [
+      "0982"
+    ],
+    "minimal_digit_prefixes": [
+      "09825",
+      "09826"
+    ],
+    "shortest_question_code": "09825",
+    "source_row_ids": [
+      "09:67"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "宮崎県|高千穂",
+    "ma_name": "高千穂",
+    "prefecture_group": "宮崎県",
+    "original_area_codes": [
+      "0982"
+    ],
+    "minimal_digit_prefixes": [
+      "09827",
+      "09828"
+    ],
+    "shortest_question_code": "09827",
+    "source_row_ids": [
+      "09:68"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "宮崎県|高鍋",
+    "ma_name": "高鍋",
+    "prefecture_group": "宮崎県",
+    "original_area_codes": [
+      "0983"
+    ],
+    "minimal_digit_prefixes": [
+      "0983"
+    ],
+    "shortest_question_code": "0983",
+    "source_row_ids": [
+      "09:69"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "宮崎県|小林",
+    "ma_name": "小林",
+    "prefecture_group": "宮崎県",
+    "original_area_codes": [
+      "0984"
+    ],
+    "minimal_digit_prefixes": [
+      "0984"
+    ],
+    "shortest_question_code": "0984",
+    "source_row_ids": [
+      "09:70"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "宮崎県|宮崎",
+    "ma_name": "宮崎",
+    "prefecture_group": "宮崎県",
+    "original_area_codes": [
+      "0985"
+    ],
+    "minimal_digit_prefixes": [
+      "0985"
+    ],
+    "shortest_question_code": "0985",
+    "source_row_ids": [
+      "09:71"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "宮崎県|都城",
+    "ma_name": "都城",
+    "prefecture_group": "宮崎県",
+    "original_area_codes": [
+      "0986"
+    ],
+    "minimal_digit_prefixes": [
+      "0986"
+    ],
+    "shortest_question_code": "0986",
+    "source_row_ids": [
+      "09:72"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "宮崎県|日南",
+    "ma_name": "日南",
+    "prefecture_group": "宮崎県",
+    "original_area_codes": [
+      "0987"
+    ],
+    "minimal_digit_prefixes": [
+      "0987"
+    ],
+    "shortest_question_code": "0987",
+    "source_row_ids": [
+      "09:73"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "鹿児島県|中之島",
+    "ma_name": "中之島",
+    "prefecture_group": "鹿児島県",
+    "original_area_codes": [
+      "09912"
+    ],
+    "minimal_digit_prefixes": [
+      "09912"
+    ],
+    "shortest_question_code": "09912",
+    "source_row_ids": [
+      "09:76"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "鹿児島県|硫黄島",
+    "ma_name": "硫黄島",
+    "prefecture_group": "鹿児島県",
+    "original_area_codes": [
+      "09913"
+    ],
+    "minimal_digit_prefixes": [
+      "09913"
+    ],
+    "shortest_question_code": "09913",
+    "source_row_ids": [
+      "09:77"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "鹿児島県|鹿児島",
+    "ma_name": "鹿児島",
+    "prefecture_group": "鹿児島県",
+    "original_area_codes": [
+      "099"
+    ],
+    "minimal_digit_prefixes": [
+      "0992",
+      "0998"
+    ],
+    "shortest_question_code": "0992",
+    "source_row_ids": [
+      "09:78"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "鹿児島県|指宿",
+    "ma_name": "指宿",
+    "prefecture_group": "鹿児島県",
+    "original_area_codes": [
+      "0993"
+    ],
+    "minimal_digit_prefixes": [
+      "09932",
+      "09933",
+      "09934"
+    ],
+    "shortest_question_code": "09932",
+    "source_row_ids": [
+      "09:79"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "鹿児島県|加世田",
+    "ma_name": "加世田",
+    "prefecture_group": "鹿児島県",
+    "original_area_codes": [
+      "0993"
+    ],
+    "minimal_digit_prefixes": [
+      "09935",
+      "09936",
+      "09937",
+      "09938"
+    ],
+    "shortest_question_code": "09935",
+    "source_row_ids": [
+      "09:80"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "鹿児島県|大根占",
+    "ma_name": "大根占",
+    "prefecture_group": "鹿児島県",
+    "original_area_codes": [
+      "0994"
+    ],
+    "minimal_digit_prefixes": [
+      "09942",
+      "09949"
+    ],
+    "shortest_question_code": "09942",
+    "source_row_ids": [
+      "09:81"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "鹿児島県|鹿屋",
+    "ma_name": "鹿屋",
+    "prefecture_group": "鹿児島県",
+    "original_area_codes": [
+      "0994"
+    ],
+    "minimal_digit_prefixes": [
+      "09943",
+      "09944",
+      "09945",
+      "09946"
+    ],
+    "shortest_question_code": "09943",
+    "source_row_ids": [
+      "09:82"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "鹿児島県|志布志",
+    "ma_name": "志布志",
+    "prefecture_group": "鹿児島県",
+    "original_area_codes": [
+      "099"
+    ],
+    "minimal_digit_prefixes": [
+      "09940",
+      "09947",
+      "09948"
+    ],
+    "shortest_question_code": "09940",
+    "source_row_ids": [
+      "09:83"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "鹿児島県|大口",
+    "ma_name": "大口",
+    "prefecture_group": "鹿児島県",
+    "original_area_codes": [
+      "0995"
+    ],
+    "minimal_digit_prefixes": [
+      "09952",
+      "09953"
+    ],
+    "shortest_question_code": "09952",
+    "source_row_ids": [
+      "09:84"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "鹿児島県|加治木",
+    "ma_name": "加治木",
+    "prefecture_group": "鹿児島県",
+    "original_area_codes": [
+      "0995"
+    ],
+    "minimal_digit_prefixes": [
+      "09954",
+      "09955",
+      "09956",
+      "09957"
+    ],
+    "shortest_question_code": "09954",
+    "source_row_ids": [
+      "09:85"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "鹿児島県|川内",
+    "ma_name": "川内",
+    "prefecture_group": "鹿児島県",
+    "original_area_codes": [
+      "0996"
+    ],
+    "minimal_digit_prefixes": [
+      "09962",
+      "09963",
+      "09964",
+      "09965"
+    ],
+    "shortest_question_code": "09962",
+    "source_row_ids": [
+      "09:86"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "鹿児島県|出水",
+    "ma_name": "出水",
+    "prefecture_group": "鹿児島県",
+    "original_area_codes": [
+      "0996"
+    ],
+    "minimal_digit_prefixes": [
+      "09966",
+      "09967",
+      "09968"
+    ],
+    "shortest_question_code": "09966",
+    "source_row_ids": [
+      "09:87"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "鹿児島県|中甑",
+    "ma_name": "中甑",
+    "prefecture_group": "鹿児島県",
+    "original_area_codes": [
+      "09969"
+    ],
+    "minimal_digit_prefixes": [
+      "09969"
+    ],
+    "shortest_question_code": "09969",
+    "source_row_ids": [
+      "09:88"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "鹿児島県|種子島",
+    "ma_name": "種子島",
+    "prefecture_group": "鹿児島県",
+    "original_area_codes": [
+      "0997"
+    ],
+    "minimal_digit_prefixes": [
+      "09972",
+      "09973"
+    ],
+    "shortest_question_code": "09972",
+    "source_row_ids": [
+      "09:89"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "鹿児島県|屋久島",
+    "ma_name": "屋久島",
+    "prefecture_group": "鹿児島県",
+    "original_area_codes": [
+      "0997"
+    ],
+    "minimal_digit_prefixes": [
+      "09974"
+    ],
+    "shortest_question_code": "09974",
+    "source_row_ids": [
+      "09:90"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "鹿児島県|名瀬",
+    "ma_name": "名瀬",
+    "prefecture_group": "鹿児島県",
+    "original_area_codes": [
+      "0997"
+    ],
+    "minimal_digit_prefixes": [
+      "09975",
+      "09976"
+    ],
+    "shortest_question_code": "09975",
+    "source_row_ids": [
+      "09:91"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "鹿児島県|瀬戸内",
+    "ma_name": "瀬戸内",
+    "prefecture_group": "鹿児島県",
+    "original_area_codes": [
+      "0997"
+    ],
+    "minimal_digit_prefixes": [
+      "09977"
+    ],
+    "shortest_question_code": "09977",
+    "source_row_ids": [
+      "09:92"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "鹿児島県|徳之島",
+    "ma_name": "徳之島",
+    "prefecture_group": "鹿児島県",
+    "original_area_codes": [
+      "0997"
+    ],
+    "minimal_digit_prefixes": [
+      "09978",
+      "09979"
+    ],
+    "shortest_question_code": "09978",
+    "source_row_ids": [
+      "09:93"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "沖縄県|南大東",
+    "ma_name": "南大東",
+    "prefecture_group": "沖縄県",
+    "original_area_codes": [
+      "09802"
+    ],
+    "minimal_digit_prefixes": [
+      "09802"
+    ],
+    "shortest_question_code": "09802",
+    "source_row_ids": [
+      "09:95"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "沖縄県|名護",
+    "ma_name": "名護",
+    "prefecture_group": "沖縄県",
+    "original_area_codes": [
+      "0980"
+    ],
+    "minimal_digit_prefixes": [
+      "09803",
+      "09804",
+      "09805"
+    ],
+    "shortest_question_code": "09803",
+    "source_row_ids": [
+      "09:96"
+    ],
+    "has_unverified_assignments": false
+  },
+  {
+    "ma_key": "沖縄県|沖縄宮古",
+    "ma_name": "沖縄宮古",
+    "prefecture_group": "沖縄県",
+    "original_area_codes": [
+      "0980"
+    ],
+    "minimal_digit_prefixes": [],
+    "shortest_question_code": null,
+    "source_row_ids": [
+      "09:97"
+    ],
+    "has_unverified_assignments": true
+  },
+  {
+    "ma_key": "沖縄県|八重山",
+    "ma_name": "八重山",
+    "prefecture_group": "沖縄県",
+    "original_area_codes": [
+      "0980"
+    ],
+    "minimal_digit_prefixes": [],
+    "shortest_question_code": null,
+    "source_row_ids": [
+      "09:98"
+    ],
+    "has_unverified_assignments": true
+  },
+  {
+    "ma_key": "沖縄県|那覇",
+    "ma_name": "那覇",
+    "prefecture_group": "沖縄県",
+    "original_area_codes": [
+      "098"
+    ],
+    "minimal_digit_prefixes": [
+      "0988",
+      "0989"
+    ],
+    "shortest_question_code": "0988",
+    "source_row_ids": [
+      "09:99"
+    ],
+    "has_unverified_assignments": false
+  }
+]
